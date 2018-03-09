@@ -77,7 +77,8 @@ tl;dr: Scales every component on the page by scaling every property value whose 
 ## Shortcomings
 
 * Scales everything on the page at once
-* Does not deal with special cases for `skin.css` (has half-pixel values)
+* Does not deal with special cases for `skin.css` (has half-pixel values for `box-shadow`)
+* Not perfectly optimal for all use cases as scale overrides are present regardless of whether they are needed
 
 
 # REM scaling with automatic overrides (extended)
@@ -158,6 +159,7 @@ tl;dr: Scales every component on the page by scaling every property value whose 
 
 * Scales everything on the page at once
 * Increased complexity of implementation
+* Not perfectly optimal for all use cases as scale overrides are present regardless of whether they are needed
 
 
 # Token-based scaling
