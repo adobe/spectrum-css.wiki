@@ -272,6 +272,7 @@ This algorithm considers `md` to be the default scale.
 
 ## Shortcomings
 
+* Every pixel value in every component must be calculated from a scaled DNA token, including hacks, positioning, etc (every pixel value in every component must be manually updated, tested, audited)
 * Results in many additional CSS files
 * Values that could be calculated in the browser are calculated at compile time (CSS doesn't do the work for us)
 * Deep nesting different scales and color stops becomes problematic
