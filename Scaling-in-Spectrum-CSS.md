@@ -117,6 +117,7 @@ tl;dr: Scales every component on the page by scaling every property value whose 
     * for each scale except `md` as `$scale`
       * diff `$colorStopMd` and `temp/$component/colorStops/$color-$scale.css` as `$colorScaleOverrides`
       * wrap `.spectrum--$scale .spectrum--$color { $colorScaleOverrides }` as `$colorScaleOverrides`
+      * replace all `(.*px)` in `$colorScaleOverrides` with `noscale($1)`
       * append `$colorScaleOverrides` to `$allColorScaleOverrides`
     * store `$allColorScaleOverrides` as `dist/$component/multiStops/$color.css`
 
@@ -124,6 +125,7 @@ tl;dr: Scales every component on the page by scaling every property value whose 
     * for each color stop as `$color`
       * diff `temp/$component/colorStops/light-md.css` and `temp/$component/colorStops/light-$scale.css` as `$scaleOverrides`
       * wrap `.spectrum--large { $scaleOverrides }` as `$scaleOverrides`
+      * replace all `(.*px)` in `$scaleOverrides` with `noscale($1)`
       * concat `temp/$component/colorStops/light-md.css` and `$scaleOverrides` as `$colorStop`
       * store `$colorStop` as `dist/$component/colorStops/$color.css`
 
