@@ -5,7 +5,7 @@ tl;dr: Scales every component on the page by scaling every property value whose 
 ## Mechanism
 
 * for each scale except `md` as `$scale`,`$scaleFactor`
-  * append `.spectrum--$scale { font-size: 16 * $scaleFactor }` to `components/page/index.css`
+  * append `.spectrum--$scale { font-size: 16px * $scaleFactor }` to `components/page/index.css`
 
 * for each component that looks bad when scaled, defined `.spectrum--$scale { ... }` with manual overrides
 
@@ -41,7 +41,7 @@ tl;dr: Scales every component on the page by scaling every property value whose 
 ## Mechanism
 
 * for each scale except `md` as `$scale`,`$scaleFactor`
-  * append `.spectrum--$scale { font-size: 16 * $scaleFactor }` to `components/page/index.css`
+  * append `.spectrum--$scale { font-size: 16px * $scaleFactor }` to `components/page/index.css`
 
 * for each component as `$component`
   * with `md` scale
