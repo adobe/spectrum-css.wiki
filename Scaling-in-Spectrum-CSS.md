@@ -1,25 +1,13 @@
-# REM scaling
+# Basic REM scaling
 
-tl;dr: Scales every component on the page by scaling every property value whose units are `rem`.
+tl;dr: Scales every component on the page by scaling every property value whose units are `rem`, overrides are done manually.
 
 ## Mechanism
 
 * for each scale except `md` as `$scale`,`$scaleFactor`
   * append `.spectrum--$scale { font-size: 16 * $scaleFactor }` to `components/page/index.css`
 
-* for each component as `$component`
-  * with `md` scale
-    * build `$component/index.css` as `dist/$component/index.css`
-  * let `$allScaleOverrides` be an empty string
-  * for each scale except `md` as `$scale`
-    * build `$component/index.css` as `$builtScale`
-    * diff `dist/$component/index.css` and `$builtScale` as `$scaleOverrides`
-    * replace all `(.*px)` in `$scaleOverrides` with `noscale($1)`
-    * append `$scaleOverrides` to `$allScaleOverrides`
-  * append `$allScaleOverrides` to `dist/$component/index.css`
-
-  Todo: Colorstops
-  Todo: Multistops
+* for each component that looks bad when scaled, defined `.spectrum--$scale { ... }` with manual overrides
 
 ## Output
 
@@ -37,10 +25,137 @@ tl;dr: Scales every component on the page by scaling every property value whose 
 
 * Dead simple
 * No changes for consumers
+* No bloat
 
 ## Shortcomings
 
 * Scales everything on the page at once
+* Does not deal with special cases automatically
+* Half pixels for many values
+
+
+# REM scaling with automatic overrides
+
+tl;dr: Scales every component on the page by scaling every property value whose units are `rem`, automatically determines DNA-provided overrides for each scale and includes them in build output.
+
+## Mechanism
+
+* for each scale except `md` as `$scale`,`$scaleFactor`
+  * append `.spectrum--$scale { font-size: 16 * $scaleFactor }` to `components/page/index.css`
+
+* for each component as `$component`
+  * with `md` scale
+    * build `$component/index.css` as `dist/$component/index.css`
+  * let `$allScaleOverrides` be an empty string
+  * for each scale except `md` as `$scale`
+    * build `$component/index.css` as `$builtScale`
+    * diff `dist/$component/index.css` and `$builtScale` as `$scaleOverrides`
+    * replace all `(.*px)` in `$scaleOverrides` with `noscale($1)`
+    * append `$scaleOverrides` to `$allScaleOverrides`
+  * append `$allScaleOverrides` to `dist/$component/index.css`
+
+## Output
+
+* `dist/component/index.css`
+* `dist/component/colorStops/light.css`
+* `dist/component/colorStops/dark.css`
+* `dist/component/multiStops/light.css`
+* `dist/component/multiStops/dark.css`
+
+## Usage
+
+* Matches current usage, all cases can be made responsive
+* Apply `.spectrum--$scale` class to the `<html>` element
+
+## Benefits
+
+* Dead simple
+* No changes to hardcoded positioning values in Spectrum CSS
+* No changes for consumers
+* Minimal bloat
+
+## Shortcomings
+
+* Scales everything on the page at once
+* Does not deal with special cases for `skin.css` (has half-pixel values)
+
+
+# REM scaling with automatic overrides (extended)
+
+tl;dr: Scales every component on the page by scaling every property value whose units are `rem`, automatically determines DNA-provided overrides for each scale and includes them in build output, performs the same operations for `skin.css` to ensure all values are properly pulled from DNA.
+
+## Mechanism
+
+* for each scale except `md` as `$scale`,`$scaleFactor`
+  * append `.spectrum--$scale { font-size: 16 * $scaleFactor }` to `components/page/index.css`
+
+* for each component as `$component`
+  * with `md` scale
+    * build `$component/index.css` as `dist/$component/index.css`
+  * let `$allScaleOverrides` be an empty string
+  * for each scale except `md` as `$scale`
+    * build `$component/index.css` as `$builtScale`
+    * diff `dist/$component/index.css` and `$builtScale` as `$scaleOverrides`
+    * replace all `(.*px)` in `$scaleOverrides` with `noscale($1)`
+    * append `$scaleOverrides` to `$allScaleOverrides`
+  * append `$allScaleOverrides` to `dist/$component/index.css`
+
+  * for each scale as `$scale`
+    * for each color stop as `$color`
+      * build `$component/skin.css` as `$builtColor`
+      * store `$builtColor` as `temp/$component/colorStops/$color-$scale.css`
+
+  * for each scale as `$scale`
+    * for each color stop as `$color`
+      * build `$component/skin.css` as `$builtColor`
+      * wrap `.spectrum--$color { $builtColor }` as `$builtColor`
+      * store `$builtColor` as `temp/$component/multiStops/$color-$scale.css`
+
+  * for each color stop as `$color`
+    * let `$allColorScaleOverrides` be an empty string
+    * read `temp/$component/colorStops/$color-md.css` as `$colorStopMd`
+    * for each scale except `md` as `$scale`
+      * diff `$colorStopMd` and `temp/$component/colorStops/$color-$scale.css` as `$colorScaleOverrides`
+      * wrap `.spectrum--$scale .spectrum--$color { $colorScaleOverrides }` as `$colorScaleOverrides`
+      * append `$colorScaleOverrides` to `$allColorScaleOverrides`
+    * store `$allColorScaleOverrides` as `dist/$component/multiStops/$color.css`
+
+  * for each scale except `md` as `$scale`
+    * for each color stop as `$color`
+      * diff `temp/$component/colorStops/light-md.css` and `temp/$component/colorStops/light-$scale.css` as `$scaleOverrides`
+      * wrap `.spectrum--large { $scaleOverrides }` as `$scaleOverrides`
+      * concat `temp/$component/colorStops/light-md.css` and `$scaleOverrides` as `$colorStop`
+      * store `$colorStop` as `dist/$component/colorStops/$color.css`
+
+  * delete `temp/$component/colorStops/*-*.css`
+  * delete `temp/$component/multiStops/*-*.css`
+
+## Output
+
+* `dist/component/index.css`
+* `dist/component/colorStops/light.css`
+* `dist/component/colorStops/dark.css`
+* `dist/component/multiStops/light.css`
+* `dist/component/multiStops/dark.css`
+
+## Usage
+
+* Matches current usage, all cases can be made responsive
+* Apply `.spectrum--$scale` class to the `<html>` element to scale
+
+## Benefits
+
+* Dead simple
+* No changes to hardcoded positioning values in Spectrum CSS
+* No changes for consumers
+* Minimal bloat
+* Pixel perfect match to Spectrum DNA
+* No half pixels
+
+## Shortcomings
+
+* Scales everything on the page at once
+
 
 
 # Token-based scaling
