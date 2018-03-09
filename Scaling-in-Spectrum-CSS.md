@@ -264,12 +264,14 @@ This algorithm considers `md` to be the default scale.
 
 * `index.css`
 * `colorStops/light.css`
+* Apply `.spectrum--$scale` class to `<html>` or any parent element
 
 ### Responsive site with multiple colorstops
 
 * `index.css`
 * `multiStops/light.css`
 * `multiStops/dark.css`
+* Apply `.spectrum--$scale` class to `<html>` or any parent element
 
 
 ## Benefits
