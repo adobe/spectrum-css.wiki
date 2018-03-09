@@ -157,7 +157,7 @@ tl;dr: Scales every component on the page by scaling every property value whose 
 ## Shortcomings
 
 * Scales everything on the page at once
-
+* Increased complexity of implementation
 
 
 # Token-based scaling
@@ -269,6 +269,10 @@ This algorithm considers `md` to be the default scale.
 * `multiStops/light.css`
 * `multiStops/dark.css`
 
+
+## Benefits
+
+* Optimized implementations for each use case
 
 ## Shortcomings
 
