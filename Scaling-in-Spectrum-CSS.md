@@ -272,11 +272,15 @@ This algorithm considers `md` to be the default scale.
 
 ## Benefits
 
-* Optimized implementations for each use case
+* Optimized implementations for each use case (no bloat)
+* Pixel perfect match to Spectrum DNA
+* No half pixels
+* Possible to easily transform output such that multiple scales can exist on the page at the same time
 
 ## Shortcomings
 
-* Every pixel value in every component must be calculated from a scaled DNA token, including hacks, positioning, etc (every pixel value in every component must be manually updated, tested, audited)
-* Results in many additional CSS files
+* Every pixel value in every component must be calculated from a scaled DNA token, including hacks, positioning, etc
+* Every pixel value in every component must be manually updated, tested, audited
+* Results in many additional CSS files, confusing consumption
 * Values that could be calculated in the browser are calculated at compile time (CSS doesn't do the work for us)
 * Deep nesting different scales and color stops becomes problematic
