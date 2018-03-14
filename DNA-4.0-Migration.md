@@ -1,29 +1,29 @@
 # Dimension issues
 
-## calendar/index.css:175:5: '--spectrum-calendar-day-border-size-key-focus'
+## calendar/index.css '--spectrum-calendar-day-border-size-key-focus'
 
 Present in colorstop CSS but should be in dimension CSS.
 
-## calendar/index.css:208:7: '--spectrum-calendar-day-font-weight-cap-selected'
+## calendar/index.css '--spectrum-calendar-day-font-weight-cap-selected'
 
 Present in colorstop CSS but should be in dimension CSS.
 
-## rule/index.css:33:3: '--spectrum-rule-subsection2-border-width'
+## rule/index.css '--spectrum-rule-subsection2-border-width'
 
-Some weirdness going on, this variable ise present in colorstop CSS with `-default` suffix: 
+Some weirdness going on, this variable ise present in colorstop CSS with `-default` suffix:
 
 ```
   --spectrum-rule-subsection2-border-width-default: 1px;
 ```
 
-## slider/index.css:105:5: '--spectrum-slider-border-width-key-focus'
+## slider/index.css '--spectrum-slider-border-width-key-focus'
 
 Present in colorstop CSS but should be in dimension CSS.
 
 
-## toast/index.css:14:3: '--spectrum-toast-font-size'
+## toast/index.css '--spectrum-toast-font-size'
 
-Some weirdness going on, this variable ise present in colorstop CSS with `-default` suffix: 
+Some weirdness going on, this variable ise present in colorstop CSS with `-default` suffix:
 
 ```
   --spectrum-toast-font-size-default: 14px;
@@ -31,16 +31,16 @@ Some weirdness going on, this variable ise present in colorstop CSS with `-defau
 
 # Color issues
 
-## button/skin.css:242:5: '--spectrum-actionbutton-text-color-hover'
+## button/skin.css '--spectrum-actionbutton-text-color-hover'
 
 Other states present, hover is not.
 
-## quickaction/skin.css:16:5: '--spectrum-quickaction-text-color-key-focus'
+## quickaction/skin.css '--spectrum-quickaction-text-color-key-focus'
 
 Other states present, focus is not.
 
-## slider/skin.css:148:5: '--spectrum-slider-fill-track-color-disabled'
-## slider/skin.css:44:3: '--spectrum-slider-fill-track-color-default'
+## slider/skin.css '--spectrum-slider-fill-track-color-disabled'
+## slider/skin.css '--spectrum-slider-fill-track-color-default'
 
 Could be `--spectrum-slider-track-color-default and `--spectrum-slider-track-color-disabled`?
 
@@ -93,10 +93,10 @@ Slider colors are named oddly - some have a `color` prefix, some do not:
   --spectrum-slider-tick-mark-color-default: rgb(225, 225, 225);
 ```
 
-## table/skin.css:90:5: '--spectrum-table-quiet-body-cell-background-color-default'
+## table/skin.css '--spectrum-table-quiet-body-cell-background-color-default'
 
 Background color present for other states, default missing.
 
-## taglist/skin.css:15:5: '--spectrum-tag-border-color-key-focus'
+## taglist/skin.css '--spectrum-tag-border-color-key-focus'
 
 Other states present with `border-color`, other attributes for key focus present, but missing `border-color`.
