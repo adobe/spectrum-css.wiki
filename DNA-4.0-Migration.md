@@ -27,6 +27,10 @@
   --spectrum-avatar-small-opacity-default: 100%;
   --spectrum-avatar-small-opacity-disabled: 30%;
 ```
+* Some colors appearing in dimension files:
+```
+  --spectrum-table-quiet-body-cell-background-color: transparent;
+```
 
 
 # Dimension issues
