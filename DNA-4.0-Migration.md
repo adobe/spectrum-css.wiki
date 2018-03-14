@@ -108,7 +108,8 @@ Other states present, hover is not.
 ### quickaction/skin.css '--spectrum-quickaction-text-color-key-focus'
 
 Other states present, focus is not.
-> checking with @nbaldwin
+> according to nate, quickaction is deprecated for quickactions, and quickactions element is really 
+> just a container group of action buttons. So the action buttons within will receive focus.
 
 ### slider/skin.css '--spectrum-slider-fill-track-color-disabled'
 ### slider/skin.css '--spectrum-slider-fill-track-color-default'
@@ -169,9 +170,9 @@ Slider colors are named oddly - some have a `color` prefix, some do not:
 ### table/skin.css '--spectrum-table-quiet-body-cell-background-color-default'
 
 Background color present for other states, default missing.
-> will check with nate, seems like a bug to me
+> will check with nate, seems like a bug to me. UPDATED: yeah, it was a bug.  fixed
 
 ### taglist/skin.css '--spectrum-tag-border-color-key-focus'
 
 Other states present with `border-color`, other attributes for key focus present, but missing `border-color`.
-> will check with nate, seems like a bug to me
+> will check with nate, seems like a bug to me. UPDATED: yeah, it was a bug.  fixed
