@@ -4,6 +4,7 @@
 * No color values should be present in dimension CSS (no transparent, etc even if it doesn't change between colorstops)
 * Values that do not change should not be repeated in output for each state
 * We don't need `scale-lg` or `scale-md` variables at all
+* All dimension values should be present for both medium and large
 
 # General oddities
 
@@ -42,6 +43,10 @@
 ```
   --spectrum-tag-font-style: regular;
   --spectrum-tag-error-font-style: regular;
+```
+* A number of variables are present for large, but not for medium, i.e.:
+```
+  --spectrum-treenav-wrap-box-shadow-spread-radius-key-focus: 2px;
 ```
 
 # Dimension issues
