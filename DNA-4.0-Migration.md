@@ -1,6 +1,19 @@
 # General oddities
 
-* Checkbox's `--spectrum-checkbox-text-font-weight-default` is repeated multiple times with the value `400` for every possible state
+* Checkbox's `--spectrum-checkbox-text-font-weight-default` is repeated multiple times with the value `400` for every possible state (and is in the wrong place, it's in colorstop CSS)
+* Lots of dropdown dimensional values appearing in colorstop CSS:
+```  --spectrum-dropdown-height: 32px;
+  --spectrum-dropdown-margin: 8px;
+  --spectrum-dropdown-padding: 12px;
+  --spectrum-dropdown-font-size: 14px;
+  --spectrum-dropdown-check-icon-width: 12px;
+  --spectrum-dropdown-check-icon-height: 12px;
+  --spectrum-dropdown-chevron-margin: 14px;
+  --spectrum-dropdown-chevron-icon-width: 12px;
+  --spectrum-dropdown-chevron-icon-height: 8px;
+  --spectrum-dropdown-icon-alert-width: 18px;
+  --spectrum-dropdown-flyout-margin: 2px;
+```
 
 # Dimension issues
 
