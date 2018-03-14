@@ -103,7 +103,7 @@ Some weirdness going on, this variable ise present in colorstop CSS with `-defau
 ### button/skin.css '--spectrum-actionbutton-text-color-hover'
 
 Other states present, hover is not.
-> checking with @nbaldwin
+> checking with @nbaldwin.  UPDATED: this was a bug, fixed.
 
 ### quickaction/skin.css '--spectrum-quickaction-text-color-key-focus'
 
