@@ -1,3 +1,7 @@
+# General oddities
+
+* Checkbox's `--spectrum-checkbox-text-font-weight-default` is repeated multiple times with the value `400` for every possible state
+
 # Dimension issues
 
 ### calendar/index.css '--spectrum-calendar-day-border-size-key-focus'
