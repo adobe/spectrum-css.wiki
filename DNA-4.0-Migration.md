@@ -14,6 +14,20 @@
   --spectrum-dropdown-icon-alert-width: 18px;
   --spectrum-dropdown-flyout-margin: 2px;
 ```
+* Some color values are quoted for some reason:
+
+```
+  --spectrum-semantic-negative-color-status: 'rgb(227, 72, 80)';
+  --spectrum-semantic-notice-color-status: 'rgb(230, 134, 25)';
+  --spectrum-semantic-positive-color-status: 'rgb(45, 157, 120)';
+  --spectrum-semantic-informative-color-status: 'rgb(38, 128, 235)';
+```
+* Some opacity values are in colorstop CSS (they don't change between colorstops, they should be in dimensional CSS):
+```
+  --spectrum-avatar-small-opacity-default: 100%;
+  --spectrum-avatar-small-opacity-disabled: 30%;
+```
+
 
 # Dimension issues
 
