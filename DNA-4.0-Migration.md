@@ -1,3 +1,10 @@
+# Spectrum CSS requirements
+
+* Only color values should be present in colorstop CSS (no dimensions, font weights, etc)
+* No color values should be present in dimension CSS (no transparent, etc even if it doesn't change between colorstops)
+* Values that do not change should not be repeated in output for each state
+* We don't need `scale-lg` or `scale-md` variables at all
+
 # General oddities
 
 * Checkbox's `--spectrum-checkbox-text-font-weight-default` is repeated multiple times with the value `400` for every possible state (and is in the wrong place, it's in colorstop CSS)
@@ -31,7 +38,11 @@
 ```
   --spectrum-table-quiet-body-cell-background-color: transparent;
 ```
-
+* Font-style is set to `regular` for `spectrum-tag`, but then redefined for the error state:
+```
+  --spectrum-tag-font-style: regular;
+  --spectrum-tag-error-font-style: regular;
+```
 
 # Dimension issues
 
