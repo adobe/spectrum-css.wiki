@@ -42,7 +42,7 @@ Other states present, focus is not.
 ### slider/skin.css '--spectrum-slider-fill-track-color-disabled'
 ### slider/skin.css '--spectrum-slider-fill-track-color-default'
 
-Could be `--spectrum-slider-track-color-default and `--spectrum-slider-track-color-disabled`?
+Could be `--spectrum-slider-track-color-default` and `--spectrum-slider-track-color-disabled`?
 
 Slider colors are named oddly - some have a `color` prefix, some do not:
 
