@@ -1,7 +1,7 @@
 To install packages in the `@spectrum` namespace, run the following command:
 
 ```
-echo $'@spectrum:registry=https://artifactory.corp.adobe.com:443/artifactory/api/npm/npm-spectrum-release/' >> ~/.npmrc
+echo $'\n@spectrum:registry=https://artifactory.corp.adobe.com:443/artifactory/api/npm/npm-spectrum-release/\n' >> ~/.npmrc
 ```
 
 To enable publish rights, run the following command:
