@@ -1,3 +1,19 @@
+* How to name a container of various and sundry items
+  * `-ItemGroup`, where `Item` is the class of items being grouped
+    * `.spectrum-FieldGroup`
+    * `.spectrum-ButtonGroup`
+  * Grouped items don't need to have special classnames and can be targeted directly
+* How to name an item in a collection?
+  * `-item`
+* How to name an item's sub-elements
+  * `-itemLabel`
+  * `-itemLink`
+* How to name nested lists?
+  * If it looks different, name it different.
+    * Name the inner-most list of items a completely different thing
+  * If it looks the same, simply nest the component
+* UI icons or icons nested in components deserve their own class
+
 We updated the naming of some components and sub elements to be more consistent, and recorded the changes and reasoning into rules:
 
 * How to target sub-elements that are already their own components
