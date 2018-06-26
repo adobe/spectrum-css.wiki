@@ -1,3 +1,5 @@
+## SUIT CSS
+
 Our naming convention is based on SUIT: https://github.com/suitcss/suit/blob/master/doc/naming-conventions.md
 
 ## How to name a container of various and sundry items
