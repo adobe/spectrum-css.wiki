@@ -31,8 +31,10 @@ npm link @spectrum/spectrum-css
 
 ```
 cd ~/repos/spectrum-css
-gulp dev
+gulp dev-heavy
 ```
+
+Note that, if you're only developing in Spectrum CSS and not testing in React Spectrum at the same time, you can use `gulp dev` for faster development (changes appear in browser in 4 seconds instead of 12).
 
 Your browser will open up, and the page will refresh whenever you make changes in Spectrum CSS.
 
