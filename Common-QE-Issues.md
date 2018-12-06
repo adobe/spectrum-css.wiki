@@ -1,0 +1,3 @@
+- Keyboard focus
+- Icon rendering
+- Browser Versions (I'm looking at you IE 10/11)
