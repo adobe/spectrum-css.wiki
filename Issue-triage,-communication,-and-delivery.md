@@ -42,3 +42,13 @@ For other branches (eg. RSP v2, IE11 support, etc), we will release as necessary
 
 # Conduct
 It should be noted that we have a [code of conduct](https://github.com/adobe/spectrum-css/blob/master/CODE_OF_CONDUCT.md) for a reason.  If it is not being followed, please let us know, so we can resolve and concerns immediately. 
+
+# Design review
+We will request design review for any pull request as needed.  A comment reflecting that process, and the result, will be added to the PR conversation.
+
+For review that takes place outside of that process, Design will notify us of changes they know are needed via issues in github.  This is generally handled by auto-generated issues in Jira, which will get mirrored here to keep this resource the master.
+
+
+# Accessibility review
+Currently this is handled when RSP gets reviewed.  We are looking into adding that into our own process directly and will document the outcome of that once there's a plan
+
