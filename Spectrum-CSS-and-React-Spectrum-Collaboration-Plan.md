@@ -1,4 +1,4 @@
-## New Features (Spectrum CSS Led)
+## New Features - Spectrum CSS Led (Ideal)
 
 - React Spectrum notifies Design/Spectrum CSS of upcoming new work
   - Design generates issue for Spectrum CSS
@@ -9,7 +9,7 @@
   - Design review.
   - Spectrum CSS released.
 
-## New Features (React Led)
+## New Features - React Led
 
 - React Spectrum works on Spectrum CSS fork
 - PR to Spectrum CSS:
