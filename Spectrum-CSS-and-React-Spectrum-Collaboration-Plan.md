@@ -22,5 +22,9 @@
 
 ## V3 Work
 
-- Gather work on `V3` branch and in the `V3` milestone.
+- Gather work on `V3` branch and in the [`V3`](https://github.com/adobe/spectrum-css/milestone/2) milestone.
 - The current master will become `V2` bugfix branch.
+
+## Bug Fixes (impacting v3)
+
+- Issues filed, added to [`V3`](https://github.com/adobe/spectrum-css/milestone/2) Milestone.
