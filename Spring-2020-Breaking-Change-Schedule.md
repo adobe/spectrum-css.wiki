@@ -6,7 +6,7 @@ There have been a lot of breaking design and API changes (eg. renaming) in the l
 Because of the new individual versioning capabilities, breaking changes will be opt-in via beta releases for a while.  The current 2.0 css code will be in bugfix mode in the meanwhile.  When a critical mass of beta updates are available, a CSS 3.0 bundle will be created, but the ability to mix and match 2.0 and 3.0 components will still be possible.  This should buffer consumers from having to pick up a large batch of breaking changes at once.
 
 # Schedule
-The schedule for these issues is determined by placing them projected sprints.  Each sprint is it's own issue milestone.  There is also a collective milestone for all the V3/Breaking work.  A project for each sprint will be used to provide backlog and progress view for the milestones.
+The schedule for these issues is determined by placing them projected sprints.  Each sprint is it's own issue milestone.  There is also a collective [milestone for V3/Breaking work](https://github.com/adobe/spectrum-css/projects/11).  A project for each sprint will be used to provide backlog and progress view for the milestones.
 
 
 
