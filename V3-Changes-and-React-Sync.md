@@ -1,34 +1,42 @@
 # High Priority
-| Component| Issue | PR |  
-|:---------:|:-----:|:--:|
-| Button | ... | ... | 
-| ButtonGroup | ... | ... | 
-| Dialog | ... | ... |
-| InputGroup | ... | ... | 
-| SearchField | ... | ... | 
-| TextArea | ... | ... | 
-| TextField | issue | [pr-537](https://github.com/adobe/spectrum-css/pull/537) |
-| TreeView | ... | ... |
+| Status | Component| Issue | PR |  
+|:------:|---------:|:-----:|:--:|
+|❌| Button | ... | ... | 
+|❌| ButtonGroup | ... | ... | 
+|❌| Dialog | ... | ... |
+|❌| TreeView | ... | ... |
+|✴️| InputGroup | ... | ... | 
+|✴️| SearchField | ... | ... | 
+|✴️| TextArea | [#142](https://github.com/adobe/spectrum-css/issues/142) | [#537](https://github.com/adobe/spectrum-css/pull/537) |
+|✴️| TextField | [#142](https://github.com/adobe/spectrum-css/issues/142) | [#537](https://github.com/adobe/spectrum-css/pull/537) |
 
 # Medium Priority
-| Component | Issue | PR |  
-|:---------:|:-----:|:--:|
-| Checkbox | ... | ... | 
-| FieldGroup | ... | ... | 
-| FieldLabel | ... | ... | 
-| Form | ... | ... | 
-| Menu | ... | ... | 
-| Radio | ... | ... | 
-| Stepper | ... | ... | 
-| Switch | ... | ... | 
-| Tags | ... | ... | 
+| Status | Component| Issue | PR |  
+|:------:|---------:|:-----:|:--:|
+|❌| FieldGroup | ... | ... | 
+|❌| FieldLabel | ... | ... | 
+|❌| Form | ... | ... | 
+|❌| Menu | ... | ... | 
+|❌| Stepper | ... | ... | 
+|❌| Tags | ... | ... | 
+|✅| Checkbox | ... | ... | 
+|✅| Radio | ... | ... | 
+|✅| Switch | ... | ... | 
 
 
 # Low Priority
-| Component |  Issue | PR |  
-|:---------:|:-----:|:--:|
-| BarLoader | ... | ... | 
-| Breadcrumb | ... | ... | 
-| Calendar | ... | ... | 
-| CircleLoader | ... | ... | 
-| Link | ... | ... | 
+| Status | Component| Issue | PR |  
+|:------:|---------:|:-----:|:--:|
+|❌| Link | ... | ... | 
+|❌| Breadcrumb | ... | ... | 
+|✅| BarLoader | ... | ... | 
+|✅| Calendar | ... | ... | 
+|✅| CircleLoader | ... | ... | 
+
+
+## Legend
+
+* ❌ - Not started
+* ✴️ - In progress
+* ✅ - Complete (changes from RSP V3 fork integrated)
+
