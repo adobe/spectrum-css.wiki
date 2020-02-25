@@ -5,8 +5,8 @@
 |❌| ButtonGroup | ... | ... | 
 |❌| Dialog | ... | ... |
 |❌| TreeView | ... | ... |
-|✴️| InputGroup | ... | ... | 
-|✴️| SearchField | ... | ... | 
+|✴️| InputGroup | ... | [#537](https://github.com/adobe/spectrum-css/pull/537) | 
+|✴️| SearchField | ... | [#537](https://github.com/adobe/spectrum-css/pull/537) | 
 |✴️| TextArea | [#142](https://github.com/adobe/spectrum-css/issues/142) | [#537](https://github.com/adobe/spectrum-css/pull/537) |
 |✴️| TextField | [#142](https://github.com/adobe/spectrum-css/issues/142) | [#537](https://github.com/adobe/spectrum-css/pull/537) |
 
