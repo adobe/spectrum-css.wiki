@@ -35,6 +35,21 @@ There are a number of components that have had changes in RSP V3's fork that we 
 
 These components and their priorities are documented here: https://github.com/adobe/spectrum-css/wiki/V3-Changes-and-React-Sync
 
+Each of these components needs a PR to be sent by the Spectrum CSS team to the Spectrum CSS project, using the code from RSP V3's fork. The following steps outline how that is done
+
+1. Create a Spectrum CSS branch off of `rtl`, copy in the component's CSS from RSP V3
+2. Commit the changes
+3. Change the author of the commit to whoever authored the changes (`git commit --amend --author="Rob Snow <rsnow@adobe.com>"`)
+4. If applicable, update all examples in `.yml` files to use the modified markup (the RSP V3 fork does not have `.yml` files with updated examples)
+5. If applicable, add examples for any new modifiers/states included in the CSS
+5. If applicable, add a migration guide for the breaking changes (similar table as we did for Typography http://spectrum-css-archives.s3-website.us-east-2.amazonaws.com/2.17.0/docs/typography.html#migratingfromdeprecatedtypography)
+6. Send a PR against the `rtl` branch
+7. Start reviewing it and ping the relevant authors is necessary.
+a. evaluate browser support (i.e. new Dialog uses grids)
+b. ensure design is correct or at least as broken as it was before (paste over XD files)
+c. ensure any CSS changes conform to SUIT
+d. ensure any CSS changes conform to existing naming conventions
+
 ## 3. Perform beta releases with RTL support and RSP V3 changes
 
 Once the RTL PR is in, we should release beta major versions for all of the components. RSP V3 can then be updated to use those beta versions and delete the 40+ unnecessary components from its fork, leaving only those that still need a PR.
