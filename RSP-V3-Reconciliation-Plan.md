@@ -45,10 +45,10 @@ Each of these components needs a PR to be sent by the Spectrum CSS team to the S
 5. If applicable, add a migration guide for the breaking changes (similar table as we did for Typography http://spectrum-css-archives.s3-website.us-east-2.amazonaws.com/2.17.0/docs/typography.html#migratingfromdeprecatedtypography)
 6. Send a PR against the `rtl` branch
 7. Start reviewing it and ping the relevant authors is necessary.
-  a. evaluate browser support (i.e. new Dialog uses grids)
-  b. ensure design is correct or at least as broken as it was before (paste over XD files)
-  c. ensure any CSS changes conform to SUIT
-  d. ensure any CSS changes conform to existing naming conventions
+  - evaluate browser support (i.e. new Dialog uses grids)
+  - ensure design is correct or at least as broken as it was before (paste over XD files)
+  - ensure any CSS changes conform to SUIT
+  - ensure any CSS changes conform to existing naming conventions
 
 ## 3. Perform beta releases with RTL support and RSP V3 changes
 
