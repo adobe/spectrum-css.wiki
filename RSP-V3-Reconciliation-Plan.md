@@ -24,14 +24,17 @@ There are a number of components that have had changes in RSP V3's fork that we 
 - `dialog` - CSS grid, changes to warning/error
 - `fieldgroup` - `--positionSide` added, horizontal added, SUIT issues
 - `fieldlabel` - changed to flex layout, added `--positionSide`, form changed
-- `inputgroup` - added is-disabled, datepicker endField and friends, focus-ring tweaks
 - `link` - added quiet link, added secondary link, changed underline and cursor
 - `menu` - focus fix, selected color changed
-- `search` - DNA var changes, markup changes
 - `stepper` - line height, focus changes
 - `tags` - Icon/Avatar markup changes, clearbutton renamed, deletable -> removable
-- `textfield` - markup changes, SUIT issues
 - `treeview` - added Treeview Heading
+
+#### In progress:
+
+- `inputgroup` - added is-disabled, datepicker endField and friends, focus-ring tweaks
+- `search` - DNA var changes, markup changes
+- `textfield` - markup changes, SUIT issues
 
 These components and their priorities are documented here: https://github.com/adobe/spectrum-css/wiki/V3-Changes-and-React-Sync
 
