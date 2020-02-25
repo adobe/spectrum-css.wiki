@@ -1,34 +1,34 @@
 # High Priority
-| component | issue | pr |  
+| Component| Issue | PR |  
 |:---------:|:-----:|:--:|
-| Button | issue | pr | 
-| ButtonGroup | issue | pr | 
-| Dialog | issue | pr |
-| InputGroup | issue | pr | 
-| SearchField | issue | pr | 
-| TextArea | issue | pr | 
-| TextField | issue | [pr](https://github.com/adobe/spectrum-css/pull/537) |
-| TreeView | issue | pr |
+| Button | ... | ... | 
+| ButtonGroup | ... | ... | 
+| Dialog | ... | ... |
+| InputGroup | ... | ... | 
+| SearchField | ... | ... | 
+| TextArea | ... | ... | 
+| TextField | issue | [pr-537](https://github.com/adobe/spectrum-css/pull/537) |
+| TreeView | ... | ... |
 
 # Medium Priority
-| component | issue | pr |  
+| Component | Issue | PR |  
 |:---------:|:-----:|:--:|
-| Checkbox | issue | pr | 
-| FieldGroup | issue | pr | 
-| FieldLabel | issue | pr | 
-| Form | issue | pr | 
-| Menu | issue | pr | 
-| Radio | issue | pr | 
-| Stepper | issue | pr | 
-| Switch | issue | pr | 
-| Tags | issue | pr | 
+| Checkbox | ... | ... | 
+| FieldGroup | ... | ... | 
+| FieldLabel | ... | ... | 
+| Form | ... | ... | 
+| Menu | ... | ... | 
+| Radio | ... | ... | 
+| Stepper | ... | ... | 
+| Switch | ... | ... | 
+| Tags | ... | ... | 
 
 
 # Low Priority
-| component | issue | pr |  
+| Component |  Issue | PR |  
 |:---------:|:-----:|:--:|
-| BarLoader | issue | pr | 
-| Breadcrumb | issue | pr | 
-| Calendar | issue | pr | 
-| CircleLoader | issue | pr | 
-| Link | issue | pr | 
+| BarLoader | ... | ... | 
+| Breadcrumb | ... | ... | 
+| Calendar | ... | ... | 
+| CircleLoader | ... | ... | 
+| Link | ... | ... | 
