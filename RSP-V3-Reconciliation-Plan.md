@@ -53,11 +53,15 @@ Each of these components needs a PR to be sent by the Spectrum CSS team to the S
   - ensure any CSS changes conform to SUIT
   - ensure any CSS changes conform to existing naming conventions
 
-## 3. Perform beta releases with RTL support and RSP V3 changes
+## 3. Perform normal release with focus ring support
+
+The "halo" focus ring change needs to go into V2, so before we make a breaking change with RTL support, we'll release focus ring.
+
+## 4. Perform beta releases with RTL support and RSP V3 changes
 
 Once the RTL PR is in, we should release beta major versions for all of the components. RSP V3 can then be updated to use those beta versions and delete the 40+ unnecessary components from its fork, leaving only those that still need a PR.
 
-## 4. Perform remaining breaking changes
+## 5. Perform remaining breaking changes
 
 Any additional breaking changes should be made AFTER the beta versions are released, that way RSP V3 does not have to absorb breaking changes when moving to use the Spectrum CSS published packages.
 
@@ -66,7 +70,7 @@ Breaking changes are listed here: https://github.com/adobe/spectrum-css/labels/b
 A rough schedule for those changes is here: https://github.com/adobe/spectrum-css/projects/11
 
 
-## 5. Release Spectrum CSS 3.0.0 bundle
+## 6. Release Spectrum CSS 3.0.0 bundle
 
 Once those breaking changes are done, documented with migration guides, etc, we can perform the Spectrum CSS 3.0.0 release and the individually versioned components, with full RTL support and all the planned breaking changes
 
