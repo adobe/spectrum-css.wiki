@@ -1,6 +1,6 @@
 # High Priority
-| Status | Component| Issue | PR |  
-|:------:|---------:|:-----:|:--:|
+| Status | Component| Issue | PR |  Design | CSS | React |
+|:------:|---------:|:-----:|:--:|:--:|:--:|:--:|
 |❌| Button | [#547](https://github.com/adobe/spectrum-css/issues/547) | ... | 
 |❌| ButtonGroup | [#548](https://github.com/adobe/spectrum-css/issues/548) | ... | 
 |❌| Dialog | [#549](https://github.com/adobe/spectrum-css/issues/549) | ... |
