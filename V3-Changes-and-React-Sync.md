@@ -1,14 +1,14 @@
 # High Priority
-| Status | Component| Issue | PR |  Design | CSS | React |
-|:------:|---------:|:-----:|:--:|:--:|:--:|:--:|
-|❌| Button | [#547](https://github.com/adobe/spectrum-css/issues/547) | ... | 
-|❌| ButtonGroup | [#548](https://github.com/adobe/spectrum-css/issues/548) | ... | 
-|❌| Dialog | [#549](https://github.com/adobe/spectrum-css/issues/549) | ... |
-|❌| TreeView | [#559](https://github.com/adobe/spectrum-css/issues/559) | ... |
-|✴️| InputGroup | [#552](https://github.com/adobe/spectrum-css/issues/552) | [#537](https://github.com/adobe/spectrum-css/pull/537) | 
-|✴️| SearchField | [#555](https://github.com/adobe/spectrum-css/issues/555) | [#537](https://github.com/adobe/spectrum-css/pull/537) | 
-|✴️| TextArea | [#558](https://github.com/adobe/spectrum-css/issues/558) | [#537](https://github.com/adobe/spectrum-css/pull/537) |
-|✴️| TextField | [#558](https://github.com/adobe/spectrum-css/issues/558) | [#537](https://github.com/adobe/spectrum-css/pull/537) |
+| Status | Component| React -> CSS | VRT |  Design | RTL | T-Shirt | L&A | CSS -> React |
+|:------:|---------:|:-----:|:--:|:--:|:--:|:--:|:--:|:--:|
+|❌| Button | [#547](https://github.com/adobe/spectrum-css/issues/547) | ... | ... | ... | ... | ... | ... | 
+|❌| ButtonGroup | [#548](https://github.com/adobe/spectrum-css/issues/548) | ... | ... | ... | ... | ... | ... | 
+|❌| Dialog | [#549](https://github.com/adobe/spectrum-css/issues/549) | ... | ... | ... | ... | ... | ... |
+|❌| TreeView | [#559](https://github.com/adobe/spectrum-css/issues/559) |  ... | ... | ... | ... | ... | ... |
+|✴️| InputGroup | [#552](https://github.com/adobe/spectrum-css/issues/552) ([PR #537](https://github.com/adobe/spectrum-css/pull/537)) | ... | ... | ... | ... | ... | ... | 
+|✴️| SearchField | [#555](https://github.com/adobe/spectrum-css/issues/555) ([PR #537](https://github.com/adobe/spectrum-css/pull/537)) | ... | ... | ... | ... | ... | ... |
+|✴️| TextArea | [#558](https://github.com/adobe/spectrum-css/issues/558) ([ PR #537](https://github.com/adobe/spectrum-css/pull/537)) | ... | ... | ... | ... | ... | ... |
+|✴️| TextField | [#558](https://github.com/adobe/spectrum-css/issues/558) ([PR #537](https://github.com/adobe/spectrum-css/pull/537)) | ... | ... | ... | ... | ... | ... |
 
 # Medium Priority
 | Status | Component| Issue | PR |  
