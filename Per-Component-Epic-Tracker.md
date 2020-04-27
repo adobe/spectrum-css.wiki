@@ -1,7 +1,7 @@
 ... `TBD` &nbsp;&nbsp; ⚫ `TODO` &nbsp;&nbsp; 🟡 `WIP`  &nbsp;&nbsp; 🟢 `DONE` &nbsp;&nbsp; 🔴 `OH NO` &nbsp;&nbsp; 
 
 
-| Status | Component| RSP&nbsp;&#x2011;&gt;&nbsp;CSS | VRT |  Design | T&#x2011;Shirt | L&A | CSS&nbsp;&#x2011;&gt;&nbsp;RSP |
+| Status | Component| RSP&nbsp;&#x2011;&gt; | VRT |  Design | T&#x2011;Shirt | L&A | &#x2011;&gt;&nbsp;RSP |
 |:------:|:---------:|:-----:|:--:|:--:|:--:|:--:|:--:|
 |⚫|accordion| ... | 🟢 | ... | ... | ... | ... | ... || ... | ... | ... | ... | ... | ... |
 |⚫|actionbar| ... | 🟢 | ... | ... | ... | ... |
