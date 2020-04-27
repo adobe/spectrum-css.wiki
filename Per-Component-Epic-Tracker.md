@@ -14,7 +14,7 @@
 |⚫|barloader| ... | ... | ... | ... | ... | ... |
 |⚫|breadcrumb| ... | ... | ... | ... | ... | ... |
 |🟡|[button][button docs] ( + [actionbutton][actionbutton docs])|🟡 [#547][button pr] | 🟢  | 🟡 [#547][button pr] | ... | ... | ... |
-| 🟡 |buttongroup| 🟡 [#548][548] | 🟢  | ... | ... | ... | ... |
+| 🟡 |buttongroup| 🟡 [#548][buttongroup pr] | 🟢  | ... | ... | ... | ... |
 |⚫|calendar| ... | ... | ... | ... | ... | ... |
 |⚫|card| ... | ... | ... | ... | ... | ... |
 |⚫|checkbox| ... | ... | ... | ... | ... | ... |
@@ -61,7 +61,7 @@
 |⚫|toast| ... | ... | ... | ... | ... | ... |
 |⚫|toggle| ... | ... | ... | ... | ... | ... |
 |⚫|tooltip| ... | ... | ... | ... | ... | ... |
-|⚫|treeview| ... | ... | ... | ... | ... | ... |
+|🟡|treeview| 🟡 [#559][treeview pr] | ... | 🟡 [#559][treeview pr] | ... | ... | ... |
 |⚫|typography| ... | ... | ... | ... | ... | ... |
 |⚫|underlay| ... | ... | ... | ... | ... | ... |
 |⚫|vars| ... | ... | ... | ... | ... | ... |
@@ -70,6 +70,7 @@
 [button pr]: https://github.com/adobe/spectrum-css/issues/547
 [buttongroup pr]: https://github.com/adobe/spectrum-css/issues/548
 [dialog pr]: https://github.com/adobe/spectrum-css/issues/549
+[treeview pr]: https://github.com/adobe/spectrum-css/issues/559
 
 [button docs]: https://spectrum.adobe.com/page/button/
 [actionbutton docs]: https://spectrum.adobe.com/page/actionbutton/
