@@ -1,7 +1,7 @@
 ... `TBD` &nbsp;&nbsp; ⚫ `TODO` &nbsp;&nbsp; 🟡 `WIP`  &nbsp;&nbsp; 🟢 `DONE` &nbsp;&nbsp; 🔴 `OH NO` &nbsp;&nbsp; 
 
 
-| Status | Component| React -> CSS | VRT |  Design | T-Shirt | L&A | CSS -> React |
+| Status | Component| RSP&nbsp;&#45;&gt;&nbsp;CSS | VRT |  Design | T&#45;Shirt | L&A | CSS&nbsp;&#45;&gt;&nbsp;RSP |
 |:------:|:---------:|:-----:|:--:|:--:|:--:|:--:|:--:|
 |⚫|accordion| ... | 🟢 | ... | ... | ... | ... | ... || ... | ... | ... | ... | ... | ... |
 |⚫|actionbar| ... | 🟢 | ... | ... | ... | ... |
@@ -37,7 +37,7 @@
 |⚫|miller| ... | 🟢 | ... | ... | ... | ... |
 |⚫|overlay| ... | n/a | ... | ... | ... | ... |
 |⚫|page| ... | 🟢 | ... | ... | ... | ... |
-|⚫|pagination| 🟢 | ... | ... | ... | ... | ... |
+|⚫|pagination| ... | 🟢 | ... | ... | ... | ... |
 |⚫|popover| ... |🟢 | ... | ... | ... | ... |
 |⚫|quickaction| ... | 🟢 | ... | ... | ... | ... |
 |⚫|radio| ... | 🟢 | ... | ... | ... | ... |
