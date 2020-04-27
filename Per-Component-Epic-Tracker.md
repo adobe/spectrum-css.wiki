@@ -1,4 +1,4 @@
-⚫ `TBD` &nbsp;&nbsp; 🟡 `WIP`  &nbsp;&nbsp; 🟢 `ALL GOOD`  &nbsp;&nbsp; 🔴 `OH NO`
+... `TBD` &nbsp;&nbsp; ⚫ `TODO` &nbsp;&nbsp; 🟡 `WIP`  &nbsp;&nbsp; 🟢 `ALL GOOD` &nbsp;&nbsp; 🔴 `OH NO` &nbsp;&nbsp; 
 
 
 | Status | Component| React -> CSS | VRT |  Design | RTL | T-Shirt | L&A | CSS -> React |
@@ -13,8 +13,8 @@
 |⚫|banner| ... | ... | ... | ... | ... | ... | ... |
 |⚫|barloader| ... | ... | ... | ... | ... | ... | ... |
 |⚫|breadcrumb| ... | ... | ... | ... | ... | ... | ... |
-|🟡|button ( + actionbutton)|[#547](https://github.com/adobe/spectrum-css/issues/547) | ✅ | ... | ... | ... | ... | ... |
-| 🟡 |buttongroup| [#548](https://github.com/adobe/spectrum-css/issues/548) | ✅ | ... | ... | ... | ... | ... |
+|🟡|[button][button docs] ( + [actionbutton][actionbutton docs])|🟡 [#547][547] | 🟢  | 🟡 [#547][547] | ... | ... | ... | ... |
+| 🟡 |buttongroup| 🟡 [#548][548] | 🟢  | ... | ... | ... | ... | ... |
 |⚫|calendar| ... | ... | ... | ... | ... | ... | ... |
 |⚫|card| ... | ... | ... | ... | ... | ... | ... |
 |⚫|checkbox| ... | ... | ... | ... | ... | ... | ... |
@@ -67,3 +67,8 @@
 |⚫|vars| ... | ... | ... | ... | ... | ... | ... |
 |⚫|well| ... | ... | ... | ... | ... | ... | ... |
 
+[547]: https://github.com/adobe/spectrum-css/issues/547
+[548]: https://github.com/adobe/spectrum-css/issues/548
+
+[button docs]: https://spectrum.adobe.com/page/button/
+[actionbutton docs]: https://spectrum.adobe.com/page/actionbutton/
