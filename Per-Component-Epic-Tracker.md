@@ -5,7 +5,7 @@
 |:------:|:---------:|:-----:|:--:|:--:|:--:|:--:|:--:|
 |🟠|accordion| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|actionbar| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|🟡| actionbutton (button)|🟡 [#547][button pr] | 🟢 | 🟡 [#547][button pr] | ... | ... | ⚫ |
+|🟡| actionbutton (button)|🟡 [#547][button pr] | 🟢 | 🟡 [#547][button pr] | #681 | ... | ⚫ |
 |🟠|actionmenu| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|alert (dep)| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|asset| ... | 🟢 | 🟠 | ... | ... | ⚫ |
@@ -25,11 +25,11 @@
 |⚫|color loupe| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|color slider| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|color wheel| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|🟡|combobox (input group)| 🟡 [#537][inputgroup pr] | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|cyclebutton| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|🟡|datepicker (input group)| 🟡 [#537][inputgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
-|🟡|dialog| 🟡 [#549][dialog pr] | 🟢 | 🟡 [#549][dialog pr]| 🟢🟠 | ... | ⚫ |
-|⚫|dropdown -> picker| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟡|combobox (input group)| 🟡 [#537][inputgroup pr] | 🟢 | 🟢 | #682 | ... | ⚫ |
+|🟠|cyclebutton| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|datepicker (input group)| 🟡 [#537][inputgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|dialog| 🟡 [#549][dialog pr] | 🟢 | 🟠🟡 [#549][dialog pr]| ... | ... | ⚫ |
+|⚫|dropdown -> picker| ... | 🟢 | 🟢 | #683 | ... | ⚫ |
 |⚫|dropindicator| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|dropzone| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡|fieldgroup| 🟡 [#550][fieldgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
@@ -48,24 +48,24 @@
 |⚫|pagination| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|popover| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|quickaction| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|radio| 🟢 | ... | 🟢 | 🟢 | ... | ⚫ |
+|⚫|radio| 🟢 | ... | 🟢 | #684 | ... | ⚫ |
 |⚫|rating| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|rule -> divider| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|search| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡|searchwithin| 🟡 [#537][searchwithin pr] |🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|sidenav| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|slider| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|slider| ... | 🟢 | 🟢 | #685 | ... | ⚫ |
 |⚫|splitbutton| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|splitview| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|statuslight| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|statuslight| ... | 🟢 | 🟢 | #686 | ... | ⚫ |
 |⚫|steplist| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡|stepper| 🟡 [#556][stepper pr] | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|switch| 🟢 | ⚫ | 🟢 | ... | ... | ⚫ |
+|⚫|switch| 🟢 | ⚫ | 🟢 | #687 | ... | ⚫ |
 |⚫|table| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|tabs| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|🟡|tags| 🟡 [#557][tags pr] | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|tabs| ... | 🟢 | 🟢 | #688 | ... | ⚫ |
+|🟡|tags| 🟡 [#557][tags pr] | 🟢 | 🟢 | #689 | ... | ⚫ |
 |⚫|textarea| 🟡 [#537][textarea pr] | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|textfield| 🟡 [#537][textfield pr] | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|textfield| 🟡 [#537][textfield pr] | 🟢 | 🟢 | #690 | ... | ⚫ |
 |⚫|toast| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|toggle (deprecated)| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|tooltip| ... | 🟢 | 🟢 | 🟢 | ... | ⚫ |
