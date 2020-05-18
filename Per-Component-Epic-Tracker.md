@@ -5,7 +5,7 @@
 |:------:|:---------:|:-----:|:--:|:--:|:--:|:--:|:--:|
 |🟠|accordion| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|actionbar| n/a | 🟢 | 🟠 | ... | ... | ⚫ |
-|🟡| actionbutton (button)| 🟢 | 🟢 | 🟢 | #681 | ... | ⚫ |
+|🟡| actionbutton (button)| 🟢 | 🟢 | 🟢 | 🟡[#681][actionbutton pr] | ... | ⚫ |
 |🟠|actionmenu| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|alert (dep)| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|asset| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
@@ -25,11 +25,11 @@
 |⚫|color loupe| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|color slider| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|color wheel| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
-|🟡|combobox (input group)| 🟢 | 🟢 | 🟢 | 🟡 #682 | ... | ⚫ |
+|🟡|combobox (input group)| 🟢 | 🟢 | 🟢 | 🟡[#682][combobox pr] | ... | ⚫ |
 |🟠|cyclebutton| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|datepicker (input group)| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|dialog| 🟡 [#710][dialog pr] | 🟢 | 🟠🟡 [#710][dialog pr]| ... | ... | ⚫ |
-|🟡|dropdown -> picker| 🟢 | 🟢 | 🟢 | [#683][dropdown pr] | ... | ⚫ |
+|🟡|dropdown -> picker| 🟢 | 🟢 | 🟢 | 🟡[#683][dropdown pr] | ... | ⚫ |
 |🟠|dropindicator| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|dropzone| n/a | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|fieldgroup| 🟡 [#729][fieldgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
@@ -48,45 +48,50 @@
 |🟠|pagination| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|popover| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|quickaction| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|radio| 🟢 | 🟢 | 🟢 | #684 | ... | ⚫ |
+|🟡|radio| 🟢 | 🟢 | 🟢 | 🟡[#684][radio pr] | ... | ⚫ |
 |⚫|rating| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|rule -> divider| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟠|search| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|searchwithin| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|sidenav| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|slider| 🟢 | 🟢 | 🟢 | #685 | ... | ⚫ |
+|🟢|sidenav| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟡|slider| 🟢 | 🟢 | 🟢 | 🟡[#685][slider pr] | ... | ⚫ |
 |🟠|splitbutton| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|splitview| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|statuslight| 🟢 | 🟢 | 🟢 | #686 | ... | ⚫ |
+|🟡|statuslight| 🟢 | 🟢 | 🟢 | 🟡[#686][statuslight pr] | ... | ⚫ |
 |🟠|steplist| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|stepper| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|switch| 🟢 | ⚫ | 🟢 | #687 | ... | ⚫ |
-|⚫|table| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|tabs| 🟢 | 🟢 | 🟢 | #688 | ... | ⚫ |
-|🟡|tags| 🟡 [#639][tags pr] | 🟢 | 🟢 | 🟡 #689 | ... | ⚫ |
+|🟡|switch| 🟢 | ⚫ | 🟢 | 🟡[#687][switch pr] | ... | ⚫ |
+|🟢|table| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟡|tabs| 🟢 | 🟢 | 🟢 | 🟡[#688][tabs pr] | ... | ⚫ |
+|🟡|tags| 🟡 [#639][tags pr] | 🟢 | 🟢 | 🟡[#689][tags2 pr] | ... | ⚫ |
 |🟢|textarea| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|🟡|textfield| 🟢 | 🟢 | 🟢 | 🟡 #690 | ... | ⚫ |
-|⚫|toast| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|toggle (deprecated)| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟡|textfield| 🟢 | 🟢 | 🟢 | 🟡[#690][textfield pr] | ... | ⚫ |
+|🟢|toast| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|toggle (deprecated)| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡|tooltip| 🟡 (see [#532][rtl pr]) | 🟢 | 🟢 | 🟢 | ... | ⚫ |
 |⚫|tray (react)| n/a | ... | ... | ... | ... | ⚫ |
 |🟠|treeview| 🟢 | 🟢 | 🟢 | 🟠 | ... | ⚫ |
-|⚫|typography| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|underlay (dialog)| n/a | n/a | n/a | ... | ... | ⚫ |
+|🟢|typography| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|underlay (dialog)| n/a | n/a | n/a | ... | ... | ⚫ |
 |🟠|well| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 
-[rtl pr]: https://github.com/adobe/spectrum-css/issues/532
-[inputgroup pr]: https://github.com/adobe/spectrum-css/issues/537
-[searchwithin pr]: https://github.com/adobe/spectrum-css/issues/537
-[textarea pr]: https://github.com/adobe/spectrum-css/issues/537
-[textfield pr]: https://github.com/adobe/spectrum-css/issues/537
-[breadcrumb pr]: https://github.com/adobe/spectrum-css/issues/546
+[actionbutton pr]: https://github.com/adobe/spectrum-css/issues/681
+[breadcrumb pr]: 
+[combobox pr]: https://github.com/adobe/spectrum-css/issues/682
 [dialog pr]: https://github.com/adobe/spectrum-css/issues/710
+[dropdown pr]: https://github.com/adobe/spectrum-css/issues/683
 [fieldgroup pr]: https://github.com/adobe/spectrum-css/issues/729
 [fieldlabel pr]: https://github.com/adobe/spectrum-css/issues/729
 [form pr]: https://github.com/adobe/spectrum-css/issues/729
 [menu pr]: https://github.com/adobe/spectrum-css/issues/632
-[stepper pr]: https://github.com/adobe/spectrum-css/issues/556
+[radio pr]: https://github.com/adobe/spectrum-css/issues/684
+[rtl pr]: https://github.com/adobe/spectrum-css/issues/532
+[sider pr]: https://github.com/adobe/spectrum-css/issues/685
+[statuslight pr]: https://github.com/adobe/spectrum-css/issues/686
+[stepper pr]: 
+[switch pr]: https://github.com/adobe/spectrum-css/issues/687
+[tabs pr]: https://github.com/adobe/spectrum-css/issues/688
 [tags pr]: https://github.com/adobe/spectrum-css/issues/639
+[tags2 pr]: https://github.com/adobe/spectrum-css/issues/689
+[textfield pr]: https://github.com/adobe/spectrum-css/issues/690
 [treeview pr]: https://github.com/adobe/spectrum-css/issues/559
-[dropdown pr]: https://github.com/adobe/spectrum-css/issues/683
