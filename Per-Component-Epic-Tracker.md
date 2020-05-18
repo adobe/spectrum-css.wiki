@@ -6,7 +6,7 @@
 |🟠|accordion| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|actionbar| n/a | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡| actionbutton (button)| 🟢 | 🟢 | 🟢 | #681 | ... | ⚫ |
-|🟠|actionmenu| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|actionmenu| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|alert (dep)| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|asset| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|assetlist| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
@@ -67,7 +67,7 @@
 |🟢|textarea| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡|textfield| 🟢 | 🟢 | 🟢 | 🟡 #690 | ... | ⚫ |
 |⚫|toast| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|toggle (deprecated)| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|toggle (deprecated)| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡|tooltip| 🟡 (see [#532][rtl pr]) | 🟢 | 🟢 | 🟢 | ... | ⚫ |
 |⚫|tray (react)| n/a | ... | ... | ... | ... | ⚫ |
 |🟠|treeview| 🟢 | 🟢 | 🟢 | 🟠 | ... | ⚫ |
