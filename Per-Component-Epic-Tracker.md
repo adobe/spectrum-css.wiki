@@ -21,6 +21,10 @@
 |⚫|checkbox| 🟢 | 🟢 | ... | ... | ... | ⚫ |
 |⚫|circleloader| 🟢 | 🟢 | ... | ... | ... | ⚫ |
 |⚫|coachmark| ... | 🟢 | ... | ... | ... | ⚫ |
+|⚫|color area| ... | 🟢 | ... | ... | ... | ⚫ |
+|⚫|color loupe| ... | 🟢 | ... | ... | ... | ⚫ |
+|⚫|color slider| ... | 🟢 | ... | ... | ... | ⚫ |
+|⚫|color wheel| ... | 🟢 | ... | ... | ... | ⚫ |
 |🟡|combobox (input group)| 🟡 [#537][inputgroup pr] | 🟢 | ... | ... | ... | ⚫ |
 |⚫|cyclebutton| ... | 🟢 | ... | ... | ... | ⚫ |
 |🟡|datepicker (input group)| 🟡 [#537][inputgroup pr] | 🟢 | ... | ... | ... | ⚫ |
