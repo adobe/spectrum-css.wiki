@@ -20,30 +20,30 @@
 |⚫|card| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|checkbox| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|circleloader (progress)| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|coachmark| ... | 🟢 | 🔴🟠 | ... | ... | ⚫ |
-|⚫|color area| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|color loupe| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|color slider| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|color wheel| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|coachmark| 🟢 | 🟢 | 🔴🟠 | ... | ... | ⚫ |
+|⚫|color area| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|color loupe| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|color slider| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|color wheel| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡|combobox (input group)| 🟢 | 🟢 | 🟢 | 🟡 #682 | ... | ⚫ |
 |🟠|cyclebutton| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|datepicker (input group)| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|dialog| 🟡 [#710][dialog pr] | 🟢 | 🟠🟡 [#710][dialog pr]| ... | ... | ⚫ |
 |⚫|dropdown -> picker| ... | 🟢 | 🟢 | #683 | ... | ⚫ |
 |🟠|dropindicator| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|🟠|dropzone| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|dropzone| n/a | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|fieldgroup| 🟡 [#729][fieldgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡|fieldlabel| 🟡 [#729][fieldlabel pr] | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟠|form| 🟡[#729][form pr] | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|icon| ... | ⚫ | 🟢 | ... | ... | ⚫ |
 |🟠|illustratedmessage| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟢|inputgroup| 🟢 | 🟢 | ... | ... | ... | ⚫ |
-|⚫|label -> tag| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|🟢|link| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|label -> tag| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|link| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡|menu -> sidenav| 🟡 [#632][menu pr] | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡|meter| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟠|miller| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|overlay| ... | n/a | ... | ... | ... | ⚫ |
+|⚫|overlay| n/a | n/a | ... | ... | ... | ⚫ |
 |🟢|page (.spectrum)| ... | 🟢 | n/a | ... | ... | ⚫ |
 |🟠|pagination| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|popover| ... | 🟢 | 🟢 | ... | ... | ⚫ |
