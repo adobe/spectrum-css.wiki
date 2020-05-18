@@ -38,19 +38,19 @@
 |⚫|icon| n/a | ⚫ | 🟢 | ... | ... | ⚫ |
 |🟠|illustratedmessage| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟢|inputgroup| 🟢 | 🟢 | ... | ... | ... | ⚫ |
-|⚫|label -> tag| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|label -> tag| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟢|link| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡|menu -> sidenav| 🟡 [#632][menu pr] | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟢|meter| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟠|miller| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|overlay| n/a | n/a | ... | ... | ... | ⚫ |
+|🟢|overlay| n/a | n/a | ... | ... | ... | ⚫ |
 |🟢|page (.spectrum)| n/a | 🟢 | n/a | ... | ... | ⚫ |
 |🟠|pagination| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|popover| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|quickaction| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|popover| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|quickaction| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡|radio| 🟢 | 🟢 | 🟢 | 🟡[#684][radio pr] | ... | ⚫ |
-|⚫|rating| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|rule -> divider| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|rating| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|rule -> divider| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟠|search| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|searchwithin| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟢|sidenav| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
@@ -76,7 +76,7 @@
 |🟠|well| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 
 [actionbutton pr]: https://github.com/adobe/spectrum-css/issues/681
-[breadcrumb pr]: 
+
 [combobox pr]: https://github.com/adobe/spectrum-css/issues/682
 [dialog pr]: https://github.com/adobe/spectrum-css/issues/710
 [dropdown pr]: https://github.com/adobe/spectrum-css/issues/683
@@ -88,7 +88,7 @@
 [rtl pr]: https://github.com/adobe/spectrum-css/issues/532
 [sider pr]: https://github.com/adobe/spectrum-css/issues/685
 [statuslight pr]: https://github.com/adobe/spectrum-css/issues/686
-[stepper pr]: 
+ 
 [switch pr]: https://github.com/adobe/spectrum-css/issues/687
 [tabs pr]: https://github.com/adobe/spectrum-css/issues/688
 [tags pr]: https://github.com/adobe/spectrum-css/issues/639
