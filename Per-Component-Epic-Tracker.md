@@ -3,44 +3,45 @@
 
 | Status | Component| RSP&nbsp;&#x2011;&gt; | VRT |  Design | T&#x2011;Shirt | L&A | &#x2011;&gt;&nbsp;RSP |
 |:------:|:---------:|:-----:|:--:|:--:|:--:|:--:|:--:|
-|⚫|accordion| 🟢 | 🟢 | ... | ... | ... | ⚫ |
-|⚫|actionbar| ... | 🟢 | ... | ... | ... | ⚫ |
+|⚫|accordion| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|actionbar| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡| actionbutton (button)|🟡 [#547][button pr] | 🟢 | 🟡 [#547][button pr] | ... | ... | ⚫ |
-|⚫|actionmenu| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|alert| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|asset| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|assetlist| ... | 🟢 | ... | ... | ... | ⚫ |
+|⚫|actionmenu| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|alert (dep)| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|asset| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|assetlist| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|avatar| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|banner| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|barloader| 🟢 |🟢 | ... | ... | ... | ⚫ |
-|⚫|breadcrumb| 🟡 [#546][breadcrumb pr] | 🟢 | ... | ... | ... | ⚫ |
+|⚫|banner| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|barloader (progress)| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|breadcrumb| 🟡 [#546][breadcrumb pr] | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟡| button|🟡 [#547][button pr] | 🟢 | 🟡 [#547][button pr] | ... | ... | ⚫ |
-|🟡|buttongroup| 🟡 [#548][buttongroup pr] | 🟢 | ... | ... | ... | ⚫ |
-|⚫|calendar| 🟢 | 🟢 | ... | ... | ... | ⚫ |
-|⚫|card| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|checkbox| 🟢 | 🟢 | ... | ... | ... | ⚫ |
-|⚫|circleloader| 🟢 | 🟢 | ... | ... | ... | ⚫ |
-|⚫|coachmark| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|color area| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|color loupe| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|color slider| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|color wheel| ... | 🟢 | ... | ... | ... | ⚫ |
-|🟡|combobox (input group)| 🟡 [#537][inputgroup pr] | 🟢 | ... | ... | ... | ⚫ |
-|⚫|cyclebutton| ... | 🟢 | ... | ... | ... | ⚫ |
-|🟡|datepicker (input group)| 🟡 [#537][inputgroup pr] | 🟢 | ... | ... | ... | ⚫ |
-|🟡|dialog| 🟡 [#549][dialog pr] | 🟢 | 🟡 [#549][dialog pr]| ... | ... | ⚫ |
-|⚫|dropdown| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|dropindicator| ... | 🟢 | ... | ... | ... | ⚫ |
-|⚫|dropzone| ... | 🟢 | ... | ... | ... | ⚫ |
-|🟡|fieldgroup| 🟡 [#550][fieldgroup pr] | 🟢 | ... | ... | ... | ⚫ |
-|🟡|fieldlabel| 🟡 [#551][fieldlabel pr] | 🟢 | ... | ... | ... | ⚫ |
-|🟡|form| 🟡[#551][form pr] | 🟢 | ... | ... | ... | ⚫ |
-|⚫|icon| ... | ⚫ | ... | ... | ... | ⚫ |
-|⚫|illustratedmessage| ... | 🟢 | ... | ... | ... | ⚫ |
+|🟡|buttongroup| 🟡 [#548][buttongroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|calendar| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|card| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|checkbox| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|circleloader (progress)| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|coachmark| ... | 🟢 | 🔴🟠 | ... | ... | ⚫ |
+|⚫|color area| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|color loupe| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|color slider| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|color wheel| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟡|combobox (input group)| 🟡 [#537][inputgroup pr] | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|cyclebutton| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟡|datepicker (input group)| 🟡 [#537][inputgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟡|dialog| 🟡 [#549][dialog pr] | 🟢 | 🟡 [#549][dialog pr]| 🟢🟠 | ... | ⚫ |
+|⚫|dropdown -> picker| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|dropindicator| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|dropzone| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟡|fieldgroup| 🟡 [#550][fieldgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟡|fieldlabel| 🟡 [#551][fieldlabel pr] | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟡|form| 🟡[#551][form pr] | 🟢 | 🟠 | ... | ... | ⚫ |
+|⚫|icon| ... | ⚫ | 🟢 | ... | ... | ⚫ |
+|⚫|illustratedmessage| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡|inputgroup|  🟡 [#537][inputgroup pr] | 🟢 | ... | ... | ... | ⚫ |
-|⚫|label| ... | 🟢 | ... | ... | ... | ⚫ |
-|🟡|link| 🟡 [#553][link pr] | 🟢 | ... | ... | ... | ⚫ |
-|🟡|menu| 🟡 [#554][menu pr] | 🟢 | ... | ... | ... | ⚫ |
+|⚫|label -> tag| ... | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟡|link| 🟡 [#553][link pr] | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟡|menu -> sidenav| 🟡 [#554][menu pr] | 🟢 | 🟢 | ... | ... | ⚫ |
+|⚫|meter| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|miller| ... | 🟢 | ... | ... | ... | ⚫ |
 |⚫|overlay| ... | n/a | ... | ... | ... | ⚫ |
 |⚫|page| ... | 🟢 | ... | ... | ... | ⚫ |
