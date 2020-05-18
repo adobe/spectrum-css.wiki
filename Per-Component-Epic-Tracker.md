@@ -12,15 +12,15 @@
 |🟠|assetlist| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|avatar| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|banner| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|barloader (progress)| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|barloader (progress)| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟢|breadcrumb| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟢| button| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |🟠|buttongroup| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|calendar| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|calendar| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|card| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|checkbox| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|circleloader (progress)| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|coachmark| 🟢 | 🟢 | 🔴🟠 | ... | ... | ⚫ |
+|🟢|checkbox| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟢|circleloader (progress)| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
+|🟠|coachmark| 🟢 | 🟢 | 🔴🟠 | ... | ... | ⚫ |
 |⚫|color area| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|color loupe| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|color slider| n/a | 🟢 | 🟢 | ... | ... | ⚫ |
@@ -29,7 +29,7 @@
 |🟠|cyclebutton| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|datepicker (input group)| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|dialog| 🟡 [#710][dialog pr] | 🟢 | 🟠🟡 [#710][dialog pr]| ... | ... | ⚫ |
-|⚫|dropdown -> picker| 🟢 | 🟢 | 🟢 | #683 | ... | ⚫ |
+|🟡|dropdown -> picker| 🟢 | 🟢 | 🟢 | [#683][dropdown pr] | ... | ⚫ |
 |🟠|dropindicator| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|dropzone| n/a | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|fieldgroup| 🟡 [#729][fieldgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
@@ -89,3 +89,4 @@
 [stepper pr]: https://github.com/adobe/spectrum-css/issues/556
 [tags pr]: https://github.com/adobe/spectrum-css/issues/639
 [treeview pr]: https://github.com/adobe/spectrum-css/issues/559
+[dropdown pr]: https://github.com/adobe/spectrum-css/issues/683
