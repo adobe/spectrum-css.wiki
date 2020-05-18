@@ -30,7 +30,7 @@
 |🟠|datepicker (input group)| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|dialog| 🟡 [#710][dialog pr] | 🟢 | 🟠🟡 [#710][dialog pr]| ... | ... | ⚫ |
 |⚫|dropdown -> picker| ... | 🟢 | 🟢 | #683 | ... | ⚫ |
-|⚫|dropindicator| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|dropindicator| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|dropzone| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|fieldgroup| 🟡 [#729][fieldgroup pr] | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡|fieldlabel| 🟡 [#729][fieldlabel pr] | 🟢 | 🟢 | ... | ... | ⚫ |
@@ -51,14 +51,14 @@
 |⚫|radio| 🟢 | ... | 🟢 | #684 | ... | ⚫ |
 |⚫|rating| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|rule -> divider| ... | 🟢 | 🟢 | ... | ... | ⚫ |
-|⚫|search| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|search| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|searchwithin| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|sidenav| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|slider| ... | 🟢 | 🟢 | #685 | ... | ⚫ |
-|⚫|splitbutton| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|splitview| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|splitbutton| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|splitview| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|statuslight| ... | 🟢 | 🟢 | #686 | ... | ⚫ |
-|⚫|steplist| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|steplist| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟠|stepper| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|switch| 🟢 | ⚫ | 🟢 | #687 | ... | ⚫ |
 |⚫|table| ... | 🟢 | 🟢 | ... | ... | ⚫ |
@@ -73,7 +73,7 @@
 |🟠|treeview| 🟢 | 🟢 | 🟢 | 🟠 | ... | ⚫ |
 |⚫|typography| ... | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|underlay (dialog)| ... | n/a | n/a | ... | ... | ⚫ |
-|⚫|well| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|well| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 
 [inputgroup pr]: https://github.com/adobe/spectrum-css/issues/537
 [searchwithin pr]: https://github.com/adobe/spectrum-css/issues/537
