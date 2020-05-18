@@ -3,14 +3,14 @@
 
 | Status | Component| RSP&nbsp;&#x2011;&gt; | VRT |  Design | T&#x2011;Shirt | L&A | &#x2011;&gt;&nbsp;RSP |
 |:------:|:---------:|:-----:|:--:|:--:|:--:|:--:|:--:|
-|⚫|accordion| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|actionbar| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|accordion| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|actionbar| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |🟡| actionbutton (button)|🟡 [#547][button pr] | 🟢 | 🟡 [#547][button pr] | ... | ... | ⚫ |
-|⚫|actionmenu| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|alert (dep)| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|asset| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|assetlist| ... | 🟢 | 🟠 | ... | ... | ⚫ |
-|⚫|avatar| ... | 🟢 | ... | ... | ... | ⚫ |
+|🟠|actionmenu| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|alert (dep)| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|asset| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|assetlist| ... | 🟢 | 🟠 | ... | ... | ⚫ |
+|🟠|avatar| ... | 🟢 | ... | ... | ... | ⚫ |
 |⚫|banner| ... | 🟢 | 🟠 | ... | ... | ⚫ |
 |⚫|barloader (progress)| 🟢 | 🟢 | 🟢 | ... | ... | ⚫ |
 |⚫|breadcrumb| 🟡 [#546][breadcrumb pr] | 🟢 | 🟢 | ... | ... | ⚫ |
