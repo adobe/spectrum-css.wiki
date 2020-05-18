@@ -75,7 +75,7 @@
 |⚫|underlay (dialog)| n/a | n/a | n/a | ... | ... | ⚫ |
 |🟠|well| 🟢 | 🟢 | 🟠 | ... | ... | ⚫ |
 
-[rtl pr][https://github.com/adobe/spectrum-css/issues/532]
+[rtl pr]: https://github.com/adobe/spectrum-css/issues/532
 [inputgroup pr]: https://github.com/adobe/spectrum-css/issues/537
 [searchwithin pr]: https://github.com/adobe/spectrum-css/issues/537
 [textarea pr]: https://github.com/adobe/spectrum-css/issues/537
