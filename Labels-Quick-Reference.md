@@ -11,6 +11,7 @@ This helper shows the labels we use and why. Format is easier to use than the pa
 * `design change` : a way to separate that from housekeeping
 * `documentation` : not housekeeping or a `design change`
 * `duplicate` : represents issues already reported, should be closed 
+* `i18n` : Things like `[dir]` and other i18n related work
 * `icebox` : stuff we will probably never get around to doing; archived
 * `new component` : a component that is requested or under development
 * `prototype` : added by jiratron to track work design needs
