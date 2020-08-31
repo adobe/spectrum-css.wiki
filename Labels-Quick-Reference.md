@@ -1,4 +1,4 @@
-This helper shows the labels we use and why. Format is easier to use than the paginated list under Labels.
+This helper shows the [labels](../../labels) we use and why. Format is easier to use than the paginated list under Labels.
 
 * `a11y`: anything the accessibility folks would want to know about
 * `beta design` : already tracked as a contribution 
