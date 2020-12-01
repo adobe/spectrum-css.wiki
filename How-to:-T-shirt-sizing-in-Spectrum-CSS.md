@@ -52,7 +52,7 @@ Now, instead of directly referencing `--spectrum-button-m-primary-height` in the
 
 But wait, not only is `--spectrum-button-primary-height` undefined, but it's also meaningless -- it doesn't have a size associated with it. We actually define that variable on the modifier class for the t-shirt size:
 
-```
+```css
 .spectrum-Button--sizeM {
   --spectrum-button-primary-height: var(--spectrum-button-primary-m-height);
 }
