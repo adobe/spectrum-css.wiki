@@ -6,6 +6,8 @@ Core tokens are a new set of tokens, consisting of only system-level tokens. In 
 
 ## How do you implement core tokens?
 
+First things first, [here's ActionButton implemented with core tokens, custom properties API, and WHCM support](https://github.com/adobe/spectrum-css/pull/1430). Use this as your canonical guide for how to get things done, and read on for an explanation.
+
 ### Consult the redlines
 
 Start by finding the component you're going to implement in the XD file. You'll find it's split into two sections, the topmost being dimensional information, and the bottom most being color information. Start with dimensional information first, leaving the existing color information intact.
