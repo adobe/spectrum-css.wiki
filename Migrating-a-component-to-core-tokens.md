@@ -105,7 +105,7 @@ For instance, ActionButton's default `background-color` is `gray-75` for Spectru
 }
 ```
 
-Then, use custom property you defined below:
+Then, use the custom property you defined below:
 
 ```css
 .spectrum-ActionButton {
