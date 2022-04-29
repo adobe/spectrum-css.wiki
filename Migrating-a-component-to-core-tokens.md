@@ -1,0 +1,190 @@
+## What are core tokens?
+
+Previously, we used DNA tokens, which included a token for every attribute of every component in all possible configurations. This resulted in thousands of tokens for each component and complex build systems to pair them down and add fallbacks to system-level tokens.
+
+Core tokens are a new set of tokens, consisting of only system-level tokens. In order to know which tokens to use, an XD file is provided with annotated redlines.
+
+## How do you implement core tokens?
+
+### Consult the redlines
+
+Start by finding the component you're going to implement in the XD file. You'll find it's split into two sections, the topmost being dimensional information, and the bottom most being color information. Start with dimensional information first, leaving the existing color information intact.
+
+Each component will have redlines that define properties like `height` and `corner-radius` by pointing at aspects of the components. Your job will be to copy and paste data from this XD file into CSS within Spectrum CSS.
+
+### Token naming
+
+Token names in CSS are identical to the XD file, but with `--spectrum-` prefixed. If the XD file says `corner-radius-100`, you'll be using `var(--spectrum-corner-radius-100)`.
+
+### Organization
+
+Each property affected by tokens should have a component-level custom property defined for it. This helps us keep track of how we use tokens and makes it simple to change the value of a property in the future, should it need to change according to API or system.
+
+This means you'll have rules at the start of your file defining only the custom properties you'll be using, then rules below that actually use those custom properties to define CSS.
+
+Additionally, you'll find that we're heavily relying on custom properties to drive changes according to API and system. This means you might find `background-color` only defined once for default, hover, focus, down, and disabled, but the custom property `background-color` is using changing many times according to API.
+
+
+### Handling properties that never change
+
+Some properties never change; for instance ActionButton's `border-radius` is always `corner-radius-100`. Define a component-level custom property on a separate rule for the base classname, then use it below:
+
+```css
+.spectrum-ActionButton {
+  --spectrum-actionbutton-border-radius: var(--spectrum-corner-radius-100);
+}
+```
+
+```
+.spectrum-ActionButon {
+  border-radius: var(--spectrum-actionbutton-border-radius);
+}
+```
+
+### Handling properties that change according to API
+
+Other properties change according to API. For instance, ActionButton's `min-width` changes for each t-shirt size:
+
+* Small: `component-minimum-width-75`
+* Medium: `component-minimum-width-100`
+* Large: `component-minimum-width-200`
+* Extra-large: `component-minimum-width-300`
+
+This is where things get fun!
+
+For each t-shirt size, define a rule with the associated classname. Then, inside of that rule, define a component-level, API-agnostic custom property by the same name, for instance `--spectrum-actionbutton-min-width` and set its value to the corresponding value from the XD file:
+
+```css
+.spectrum-ActionButton--sizeS {
+  --spectrum-actionbutton-min-width: var(--spectrum-component-minimum-width-75);
+}
+
+.spectrum-ActionButton--sizeM {
+  --spectrum-actionbutton-min-width: var(--spectrum-component-minimum-width-100);
+}
+
+.spectrum-ActionButton--sizeL {
+  --spectrum-actionbutton-min-width: var(--spectrum-component-minimum-width-200);
+}
+
+.spectrum-ActionButton--sizeXL {
+  --spectrum-actionbutton-min-width: var(--spectrum-component-minimum-width-300);
+}
+```
+
+Then, define the `min-width` property on `.spectrum-ActionButton`, setting it to the custom property you defined above for each t-shirt size:
+
+```css
+
+.spectrum-ActionButton {
+  min-width: var(--spectrum-actionbutton-min-width);
+}
+```
+
+Putting those two code blocks together, you can see how applying the `.spectrum-ActionButton--size*` classes will drive the `min-width` property to be the right value for each t-shirt size.
+
+### Handling properties that change according to the system
+
+Some properties have a different value whether you're on Express or Spectrum. These are handled similarly, but with an outer class for the system.
+
+For instance, ActionButton's default `background-color` is `gray-75` for Spectrum, but `gray-200` for Express. Follow the same pattern from above, but wrap it in a system classname:
+
+```css
+.spectrum {
+  .spectrum-ActionButton {
+    --spectrum-actionbutton-background-color-default: var(--spectrum-gray-75);
+  }
+}
+
+.spectrum--express {
+  .spectrum-ActionButton {
+    --spectrum-actionbutton-background-color-default: var(--spectrum-gray-200);
+  }
+}
+```
+
+Then, use custom property you defined below:
+
+```css
+.spectrum-ActionButton {
+  background-color: var(--spectrum-actionbutton-background-color-default);
+}
+```
+
+Repeat the same thing for the hover, focus, down, and disabled states:
+
+```css
+
+.spectrum {
+  .spectrum-ActionButton {
+    --spectrum-actionbutton-background-color-default: var(--spectrum-gray-75);
+    --spectrum-actionbutton-background-color-hover: var(--spectrum-gray-50);
+    --spectrum-actionbutton-background-color-down: var(--spectrum-gray-200);
+    --spectrum-actionbutton-background-color-focus: var(--spectrum-gray-50);
+  }
+}
+
+.spectrum--express {
+  .spectrum-ActionButton {
+    --spectrum-actionbutton-background-color-default: var(--spectrum-gray-200);
+    --spectrum-actionbutton-background-color-hover: var(--spectrum-gray-300);
+    --spectrum-actionbutton-background-color-down: var(--spectrum-gray-400);
+    --spectrum-actionbutton-background-color-focus: var(--spectrum-gray-300);
+  }
+}
+
+.spectrum-ActionButton {
+  background-color: var(--spectrum-actionbutton-background-color-default);
+
+  &:hover {
+    background-color: var(--spectrum-actionbutton-background-color-hover);
+  }
+
+  &:focus-ring {
+    background-color: var(--spectrum-actionbutton-background-color-focus);
+  }
+
+  &:active {
+    background-color: var(--spectrum-actionbutton-background-color-down);
+  }
+
+  &:disabled,
+  &.is-disabled {
+    background-color: var(--spectrum-actionbutton-background-color-disabled);
+  }
+}
+```
+
+### Implementing the custom properties API
+
+For each property that changes according to a token, reference a first-choice custom property by the same name as the component-level custom properties defined above, but with `--custom`  as the prefix instead of `--spectrum`:
+
+```css
+.spectrum-ActionButton {
+  background-color: var(--custom-actionbutton-background-color-default, var(--spectrum-actionbutton-background-color-default));
+}
+```
+
+### Implementing WHCM support
+
+Just like the custom properties API, WHCM support involves adding a first-choice custom property by the same name as the component-level custom properties, but with `--highcontrast` as the prefix instead of `--custom`:
+
+```css
+.spectrum-ActionButton {
+  background-color: var(--highcontrast-actionbutton-background-color-default, var(--custom-actionbutton-background-color-default, var(--spectrum-actionbutton-background-color-default)));
+}
+```
+
+Then, define the `--highcontrast-*` custom properties in a media query within the relevant classes
+
+```css
+@media (forced-colors: active) {
+  .spectrum-ActionButton {
+    &.is-selected {
+      --highcontrast-actionbutton-background-color-default: Highlight;
+    }
+  }
+}
+```
+
+This 3-level custom property fallback ensures that high contrast wins over custom, which wins over the Spectrum default.
