@@ -24,7 +24,7 @@ Each property affected by tokens should have a component-level custom property d
 
 This means you'll have rules at the start of your file defining only the custom properties you'll be using, then rules below that actually use those custom properties to define CSS.
 
-Additionally, you'll find that we're heavily relying on custom properties to drive changes according to API and system. This means you might find `background-color` only defined once for default, hover, focus, down, and disabled, but the custom property `background-color` is using changing many times according to API.
+Additionally, you'll find that we're heavily relying on custom properties to drive changes according to API and system. This means you might find the actual `background-color` CSS property defined only once for default, hover, focus, down, and disabled, but the custom property `background-color` is using changing many times according to API.
 
 
 ### Handling properties that never change
