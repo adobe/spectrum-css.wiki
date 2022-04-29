@@ -37,7 +37,7 @@ Some properties never change; for instance ActionButton's `border-radius` is alw
 }
 ```
 
-```
+```css
 .spectrum-ActionButon {
   border-radius: var(--spectrum-actionbutton-border-radius);
 }
