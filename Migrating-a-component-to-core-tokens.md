@@ -190,3 +190,5 @@ Then, define the `--highcontrast-*` custom properties in a media query within th
 ```
 
 This 3-level custom property fallback ensures that high contrast wins over custom, which wins over the Spectrum default.
+
+To test WHCM, [enable emulation of `forced-colors: active` in the Chrome dev tools](https://developer.chrome.com/docs/devtools/rendering/emulate-css/#emulate-css-media-feature-forced-colors) and ensure things look correct.
