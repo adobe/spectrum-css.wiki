@@ -89,16 +89,18 @@ Putting those two code blocks together, you can see how applying the `.spectrum-
 
 Some properties have a different value whether you're on Express or Spectrum. These are handled similarly, but with an outer class for the system.
 
-For instance, ActionButton's default `background-color` is `gray-75` for Spectrum, but `gray-200` for Express. Follow the same pattern from above, but wrap it in a system classname:
+For instance, ActionButton's default `background-color` is `gray-75` for Spectrum, but `gray-200` for Express. Follow the same pattern from above, but wrap it in a container query. Do this in separate files that live in the `themes/` folder. You don't have to do anything special to include them, it happens automatically.
 
 ```css
-.spectrum {
+/* components/actionbutton/themes/spectrum.css */
+@container (--system: spectrum) {
   .spectrum-ActionButton {
     --spectrum-actionbutton-background-color-default: var(--spectrum-gray-75);
   }
 }
 
-.spectrum--express {
+/* components/actionbutton/themes/express.css */
+@container (--system: express) {
   .spectrum-ActionButton {
     --spectrum-actionbutton-background-color-default: var(--spectrum-gray-200);
   }
@@ -116,8 +118,8 @@ Then, use the custom property you defined below:
 Repeat the same thing for the hover, focus, down, and disabled states:
 
 ```css
-
-.spectrum {
+/* components/actionbutton/themes/spectrum.css */
+@container (--system: spectrum) {
   .spectrum-ActionButton {
     --spectrum-actionbutton-background-color-default: var(--spectrum-gray-75);
     --spectrum-actionbutton-background-color-hover: var(--spectrum-gray-50);
@@ -126,7 +128,8 @@ Repeat the same thing for the hover, focus, down, and disabled states:
   }
 }
 
-.spectrum--express {
+/* components/actionbutton/themes/express.css */
+@container (--system: express) {
   .spectrum-ActionButton {
     --spectrum-actionbutton-background-color-default: var(--spectrum-gray-200);
     --spectrum-actionbutton-background-color-hover: var(--spectrum-gray-300);
