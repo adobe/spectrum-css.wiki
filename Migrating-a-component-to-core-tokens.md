@@ -20,7 +20,7 @@ In order to build a package with core tokens using the method below, you will ha
 ```
 
 `gulpfile.js`
-```shell
+```js
 module.exports = require('@spectrum-css/component-builder-simple');
 ```
 
