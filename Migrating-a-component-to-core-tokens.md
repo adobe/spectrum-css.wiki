@@ -4,6 +4,30 @@ Previously, we used DNA tokens, which included a token for every attribute of ev
 
 Core tokens are a new set of tokens, consisting of only system-level tokens. In order to know which tokens to use, an XD file is provided with annotated redlines.
 
+## First things first: build system changes
+
+In order to build a package with core tokens using the method below, you will have to change the builder to the new `@spectrum-css/component-builder-simple`:
+
+`package.json`:
+```json
+{
+  ...
+  "devDependencies": {
+    "@spectrum-css/component-builder-simple": "^1.0.0-beta"
+    ...
+  }
+}
+```
+
+`gulpfile.js`
+```shell
+module.exports = require('@spectrum-css/component-builder-simple');
+```
+
+Once this is done, the builder will use core tokens when checking for undefined variables and will build the required `dist` output.
+
+**Note:** All packages that use core tokens should not use _any_ DNA variables, otherwise the builder will complain.
+
 ## How do you implement core tokens?
 
 First things first, [here's ActionButton implemented with core tokens, custom properties API, and WHCM support](https://github.com/adobe/spectrum-css/pull/1430). Use this as your canonical guide for how to get things done, and read on for an explanation.
@@ -195,3 +219,11 @@ Then, define the `--highcontrast-*` custom properties in a media query within th
 This 3-level custom property fallback ensures that high contrast wins over custom, which wins over the Spectrum default.
 
 To test WHCM, [enable emulation of `forced-colors: active` in the Chrome dev tools](https://developer.chrome.com/docs/devtools/rendering/emulate-css/#emulate-css-media-feature-forced-colors) and ensure things look correct.
+
+## What's with the new `dist/` output?
+
+* `dist/index.css` and `dist/index-vars.css` - ready-to-use complete CSS with all of the variables (no duplication) and component selectors (exactly how things are today)
+* `dist/index-base.css` - CSS with only the component selectors that apply themes and set up properties, none of the theme variables
+* `dist/index-theme.css` - CSS with both Spectrum and Express theme variables (no duplication), none of the component selectors that apply themes. This can be added along with `dist/index-base.css` to get the most efficient possible Spectrum + Express bundle
+`dist/themes/spectrum.css` - Component Spectrum theme variables. This gives you Spectrum support.
+* `dist/themes/express.css` - Component Express theme variables (does not require Spectrum). This gives you Express support.
