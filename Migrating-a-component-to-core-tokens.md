@@ -186,21 +186,21 @@ Repeat the same thing for the hover, focus, down, and disabled states:
 
 ### Implementing the custom properties API
 
-For each property that changes according to a token, reference a first-choice custom property by the same name as the component-level custom properties defined above, but with `--custom`  as the prefix instead of `--spectrum`:
+For each property that changes according to a token, reference a first-choice custom property by the same name as the component-level custom properties defined above, but with `--mod`  as the prefix instead of `--spectrum`:
 
 ```css
 .spectrum-ActionButton {
-  background-color: var(--custom-actionbutton-background-color-default, var(--spectrum-actionbutton-background-color-default));
+  background-color: var(--mod-actionbutton-background-color-default, var(--spectrum-actionbutton-background-color-default));
 }
 ```
 
 ### Implementing WHCM support
 
-Just like the custom properties API, WHCM support involves adding a first-choice custom property by the same name as the component-level custom properties, but with `--highcontrast` as the prefix instead of `--custom`:
+Just like the custom properties API, WHCM support involves adding a first-choice custom property by the same name as the component-level custom properties, but with `--highcontrast` as the prefix instead of `--mod`:
 
 ```css
 .spectrum-ActionButton {
-  background-color: var(--highcontrast-actionbutton-background-color-default, var(--custom-actionbutton-background-color-default, var(--spectrum-actionbutton-background-color-default)));
+  background-color: var(--highcontrast-actionbutton-background-color-default, var(--mod-actionbutton-background-color-default, var(--spectrum-actionbutton-background-color-default)));
 }
 ```
 
@@ -216,7 +216,7 @@ Then, define the `--highcontrast-*` custom properties in a media query within th
 }
 ```
 
-This 3-level custom property fallback ensures that high contrast wins over custom, which wins over the Spectrum default.
+This 3-level custom property fallback ensures that high contrast wins over modified, which wins over the Spectrum default.
 
 To test WHCM, [enable emulation of `forced-colors: active` in the Chrome dev tools](https://developer.chrome.com/docs/devtools/rendering/emulate-css/#emulate-css-media-feature-forced-colors) and ensure things look correct.
 
