@@ -28,6 +28,17 @@ Once this is done, the builder will use core tokens when checking for undefined 
 
 **Note:** All packages that use core tokens should not use _any_ DNA variables, otherwise the builder will complain.
 
+## Other dependencies changes
+
+After you've updated our `package.json` to use `@spectrum-css/component-builder-simple`, you'll also need to change a few of the component's other dependencies:
+
+1. Remove any `peerDependency` and `devDependency` instances of `@spectrum-css/vars` (we're no longer using this package).
+2. Add the latest version of `@spectrum-css/tokens` to both the `peerDependencies` and the `devDependencies`. (You can find the latest version number [here](https://www.npmjs.com/package/@spectrum-css/tokens)).
+
+After following the steps above, run `yarn install` from the root of the project.
+
+You should now be ready to begin migrating your component to core tokens.
+
 ## How do you implement core tokens?
 
 First things first, [here's ActionButton implemented with core tokens, custom properties API, and WHCM support](https://github.com/adobe/spectrum-css/pull/1430). Use this as your canonical guide for how to get things done, and read on for an explanation.
