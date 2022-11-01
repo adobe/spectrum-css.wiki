@@ -7,14 +7,14 @@ Since we will no longer need the documentation building aspects of our current b
 Some research into this is underway by Cassondra and Patrick. They will update this wiki (including replacing this sentence) when they have findings to share and directions for how to migrate a components.
 
 ## Todo 
-[ ] Share research results (here or in another document)
-[ ] Document steps to migrate a component (here or in another document)
-[ ] Implement a new VRT system based on new docs
+[ ] Share research results (here or in another document)   
+[ ] Document steps to migrate a component (here or in another document)  
+[ ] Implement a new VRT system based on new docs   
 
 # Build system changes
-Some research into this is underway by Cassondra and Patrick. They will update this wiki (including replacing this sentence) when they have findings to share and directions for how to migrate a components.
+Some research into this is underway by Cassondra and Patrick. They will update this wiki (including replacing this sentence) when they have findings to share and directions for how to migrate a components   
 
 ## Todo 
-[ ] Share research results (here or in another document)
-[ ] Document steps to migrate a component (here or in another document)
-[ ] Implement a new VRT system based on new docs
+[ ] Share research results (here or in another document)   
+[ ] Document steps to migrate a component (here or in another document)   
+[ ] Implement a new VRT system based on new docs   
