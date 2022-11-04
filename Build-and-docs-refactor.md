@@ -51,7 +51,8 @@ Some research into this is underway by Cassondra and Patrick. They will update t
 * **Recommendation**: can probably be rewritten in a new/better way.
 
 ## postcss-droproot
- ... tbd ...
+* Removes the :root rules from your css
+* **Recommendation**: keep until all components are migrated, remove when migration is complete. Might need this in certain cases.
 
 ## postcss-dropunusedvars
 * de-dupes any double-defined vars.
@@ -80,5 +81,7 @@ Some research into this is underway by Cassondra and Patrick. They will update t
 
 
 ## test-builder
-  ... tbd ...
+* creates the visual reagression test
+* **Recommendation**: keep until all components are migrated, remove when migration is complete and change to new vrt generation if being built parallely
+
 
