@@ -1,4 +1,4 @@
-The project is supported primarily by @pfulton (lead) and @castastrophe.  Other S.E. team members will contribute from time to time.  The community (both inside and outside of Adobe) may also contribute.
+The project is supported primarily by [@pfulton](https://github.com/pfulton) (lead) and [@castastrophe](https://github.com/castastrophe).  Other S.E. team members will contribute from time to time.  The community (both inside and outside of Adobe) may also contribute.
 
 While our primary focus in the near term is the migration of components to the new token library, we must also keep spectrum-css platform agnostic.  We will continue to be responsive to the needs of the other frameworks in use at Adobe.
 
