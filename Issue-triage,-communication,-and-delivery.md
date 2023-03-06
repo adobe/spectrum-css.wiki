@@ -23,7 +23,7 @@ If a pull request is started, but not ready for review, it will be marked as dra
 
 In the case of difficulty resolving decisions or difference of opinion, please note that project leadership or Spectrum management will facilitate and optionally end discussion at their discretion. 
 
-## Sizing labels
+### Sizing labels
 
 Note: the 1st and 7th places are prompts for reasoning about work, not actually used.
 
