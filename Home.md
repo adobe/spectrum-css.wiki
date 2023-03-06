@@ -1,1 +1,5 @@
-Welcome to the spectrum-css wiki!
+Welcome to the spectrum-css wiki! Spectrum CSS is an open-source implementation of Spectrum, Adobe’s design system. It includes components and resources to make applications more cohesive.
+
+![image](https://user-images.githubusercontent.com/1840295/223191566-448b3898-3c7d-461f-893e-18d6354a56b8.png)
+
+Here you can find documentation on developing for and consuming this project.
