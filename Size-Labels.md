@@ -1,5 +1,7 @@
 Note: the 1st and 7th places are prompts for reasoning about work, not actually used.
 
+Correlated with the [sizing labels](https://github.com/adobe/spectrum-css/labels?q=size).
+
 
 | Size             | Points | Description                                                           | Days-ish   | Hours-ish |
 | ---------------- | ------ | --------------------------------------------------------------------- | ---------- | --------- |
