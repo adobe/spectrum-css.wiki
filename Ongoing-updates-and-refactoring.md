@@ -26,15 +26,20 @@ The last year or two has thrown a lot churn at the Spectrum team, which led to s
 Spectrum is current studying a "Spectrum 2" refresh, though there won't be a separate release of Spectrum to implement this refresh. Instead, our refactoring is in part the "pre-work" that will ensure upcoming changes to the overall design of the system can be rolled out as updates, mainly through custom property changes.
 
 # Component deprecations
- . . . todo . . .
+We noticed the need for a better mechanism within the project for managing deprecated components, as well as deprecations within the API of the published custom properties (which is an extension of the Spectrum design data system). During this refactoring work a few components will be marked as deprecated, and we'll be making changes to how deprecation are managed and communicated.
 
 # Build and docs stack change
- . . . todo . . .
+We're moving away from Gulp as a build system in favor of vanilla javascript and Node.js based task scripts. During this effort we're also reviewing all our PostCSS functions to see what is still needed.  Some functions focused on support for Internet Exploder and polyfills that are no longer needed are being removed.
 
-# Storybook implementation
- . . . todo . . .
+Regarding documentation, we're moving away from a custom solution in favor of an 'off the shelf' system based on the [11ty project](https://www.11ty.dev). 
 
-# Switching to Chromatic
- . . . todo . . .
+The intent behind these changes is to make our stack more approachable to outsiders and easier to maintain.
+
+# Storybook & Chromatic
+Another ongoing change is to implement Storybook as supplemental documentation for all components. This allows us to implement a more detailed set of visual regression tests (VRT). A benefit here is to bring our test suite closer to the tests in [Spectrum Web Components](https://opensource.adobe.com/spectrum-web-components), which is a primary consumer of Spectrum-CSS packages, allowing for less overhead submitting updates to that project.
+
+Related to the Storybook work, we're in progress on switching our VRT stack to use [Chromatic](https://www.chromatic.com) for test automation.
+
+---
 
 If you need more detail on any of these efforts, please reach out to [@castastrophe](https://github.com/castastrophe) or [pfulton](https://github.com/pfulton)
