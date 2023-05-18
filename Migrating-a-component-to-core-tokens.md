@@ -231,6 +231,25 @@ This 3-level custom property fallback ensures that high contrast wins over modif
 
 To test WHCM, [enable emulation of `forced-colors: active` in the Chrome dev tools](https://developer.chrome.com/docs/devtools/rendering/emulate-css/#emulate-css-media-feature-forced-colors) and ensure things look correct.
 
+### Implementing CJK Tokens
+
+You may come across some tokens labeled with "-cjk". This is a commonly used abbreviation for Chinese, Japanese, and Korean languages. These tokens are for applying a slightly different token value for those languages, usually related to the typography.
+
+These CJK specific settings are defined within an `&:lang` selector for the component. Here is an example of a component that has a custom property set to a font size token by default, and then overrides its value with a different token:
+
+```css
+.spectrum-ExampleComponent {
+  --spectrum-example-title-font-size: var(--spectrum-some-font-size);
+
+  /* CJK (Chinese, Japanese, and Korean) language support */
+  &:lang(ja),
+  &:lang(zh),
+  &:lang(ko) {
+    --spectrum-example-title-font-size: var(--spectrum-some-cjk-font-size);
+  }
+}
+```
+
 ## What's with the new `dist/` output?
 
 * `dist/index.css` and `dist/index-vars.css` - ready-to-use complete CSS with all of the variables (no duplication) and component selectors (exactly how things are today)
