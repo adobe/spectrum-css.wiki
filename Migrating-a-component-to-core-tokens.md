@@ -257,3 +257,24 @@ These CJK specific settings are defined within an `&:lang` selector for the comp
 * `dist/index-theme.css` - CSS with both Spectrum and Express theme variables (no duplication), none of the component selectors that apply themes. This can be added along with `dist/index-base.css` to get the most efficient possible Spectrum + Express bundle
 `dist/themes/spectrum.css` - Component Spectrum theme variables. This gives you Spectrum support.
 * `dist/themes/express.css` - Component Express theme variables (does not require Spectrum). This gives you Express support.
+
+## Integration with Spectrum Web Components
+
+The [Spectrum Web Components project](https://github.com/adobe/spectrum-web-components/) (SWC) has made available many of the components that Spectrum CSS currently supports. In the component migration Pull Request stage, we've been releasing beta versions for migrated components that have a SWC counterpart. For components that _do not_ have a SWC counterpart, contributors should follow [the docs for generating new components](https://opensource.adobe.com/spectrum-web-components/guides/generating-components/) in the SWC project.
+
+### Auditing a beta-released, migrated component in SWC
+1. After your PR has been code reviewed and verified by design, ask for a beta release of your component.
+2. Your component's `package.json` file will be incremented to the next logical beta version number and published to npm.
+3. If you've not already done so, clone the SWC repo locally, and branch off of the latest code in `main`.
+4. In the SWC project's `packages` directory, find the corresponding component that you want to update, and update its `package.json` file to point to your newly published beta dependency.
+5. Find the `scripts/spectrum-tokens.js` file, and in the `tokenPackages` array, add the name of your component.
+6. Save all of those changes, and in the root directory of the project, run `yarn install` and then `yarn`.
+7. The SWC project should automatically generate new CSS assets based on the CSS from beta that was published.
+8. Stage and commit all of the changes in your branch and push your branch up to GitHub.
+9. Open a new draft PR for your branch, and wait until all of the GitHub checks finish their runs.
+10. Look at any failures that have occurred, paying close attention to any visual testing failures. Due to the nature of the changes that have happened between the migration from the older "vars" to the newer tokens system, _it is very, very likely_ that you will see visual testing differences.
+11. Look at each visual testing failure and determine if the differences were **intended** or **unintended**.
+12. Intended changes should be mentioned as expected with short explanations as to why they are expected (example: "updated background-color", "updated spacing").
+13. Unintended changes should be inspected and fixed by the engineer in their Spectrum CSS branch. When the fixes or changes have been made in the Spectrum CSS branch, another beta release should be requested, and the new beta released version should be consumed by the SWC branch. This process will repeat until things look correct or are acceptable by the engineer and SWC.
+14. Sometimes, a SWC component will lack support for new features or functionality introduced by the CSS beta. A discussion on Slack or in the draft PR should be initiated to figure out how to move the PR forward.
+15. Once the SWC PR has been approved, we will merge the Spectrum CSS PR and graduate the release to its full, new version. Once that full version has been published the SWC PR should be updated to consume that full version, and the PR can be taken out of draft status.
