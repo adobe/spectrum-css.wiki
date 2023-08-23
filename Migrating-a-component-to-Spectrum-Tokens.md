@@ -2,7 +2,7 @@
 
 Previously, we used DNA tokens, which included a token for every attribute of every component in all possible configurations. This resulted in thousands of tokens for each component and complex build systems to pair them down and add fallbacks to system-level tokens.
 
-Spectrum Tokens are a new set of tokens, consisting of only system-level tokens. In order to know which tokens to use, an XD file is provided with annotated redlines.
+[Spectrum Tokens](https://www.npmjs.com/package/@adobe/spectrum-tokens) are a new set of tokens, consisting of only system-level tokens. In order to know which tokens to use, an XD file is provided with annotated redlines.
 
 ## First things first: build system changes
 
@@ -205,9 +205,9 @@ For each property that changes according to a token, reference a first-choice cu
 }
 ```
 
-### Implementing WHCM support
+### Implementing Windows High Contrast Mode (WHCM) support
 
-Just like the custom properties API, WHCM support involves adding a first-choice custom property by the same name as the component-level custom properties, but with `--highcontrast` as the prefix instead of `--mod`:
+Just like the custom properties API, Windows High Contrast Mode (WHCM) support involves adding a first-choice custom property by the same name as the component-level custom properties, but with `--highcontrast` as the prefix instead of `--mod`:
 
 ```css
 .spectrum-ActionButton {
@@ -249,6 +249,9 @@ These CJK specific settings are defined within an `&:lang` selector for the comp
   }
 }
 ```
+
+## Deleting `skin.css` files
+Historically, Spectrum CSS separated styles like `color`, `background-color`, etc. into a `skin.css` file. We are no longer doing this, and as such, as a component is migrated to use Spectrum Tokens, you will take the styles found in `skin.css` and move them into `index.css`. You'll then delete `skin.css`, leaving `index.css` as the only source CSS file.
 
 ## What's with the new `dist/` output?
 
