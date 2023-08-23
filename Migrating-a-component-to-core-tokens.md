@@ -1,12 +1,12 @@
-## What are core tokens?
+## What are Spectrum Tokens?
 
 Previously, we used DNA tokens, which included a token for every attribute of every component in all possible configurations. This resulted in thousands of tokens for each component and complex build systems to pair them down and add fallbacks to system-level tokens.
 
-Core tokens are a new set of tokens, consisting of only system-level tokens. In order to know which tokens to use, an XD file is provided with annotated redlines.
+Spectrum Tokens are a new set of tokens, consisting of only system-level tokens. In order to know which tokens to use, an XD file is provided with annotated redlines.
 
 ## First things first: build system changes
 
-In order to build a package with core tokens using the method below, you will have to change the builder to the new `@spectrum-css/component-builder-simple`:
+In order to build a package with Spectrum Tokens using the method below, you will have to change the builder to the new `@spectrum-css/component-builder-simple`:
 
 `package.json`:
 ```json
@@ -24,9 +24,9 @@ In order to build a package with core tokens using the method below, you will ha
 module.exports = require('@spectrum-css/component-builder-simple');
 ```
 
-Once this is done, the builder will use core tokens when checking for undefined variables and will build the required `dist` output.
+Once this is done, the builder will use Spectrum Tokens when checking for undefined variables and will build the required `dist` output.
 
-**Note:** All packages that use core tokens should not use _any_ DNA variables, otherwise the builder will complain.
+**Note:** All packages that use Spectrum Tokens should not use _any_ DNA variables, otherwise the builder will complain.
 
 ## Other dependencies changes
 
@@ -37,11 +37,11 @@ After you've updated our `package.json` to use `@spectrum-css/component-builder-
 
 After following the steps above, run `yarn install` from the root of the project.
 
-You should now be ready to begin migrating your component to core tokens.
+You should now be ready to begin migrating your component to Spectrum Tokens.
 
-## How do you implement core tokens?
+## How do you implement Spectrum Tokens?
 
-First things first, [here's ActionButton implemented with core tokens, custom properties API, and WHCM support](https://github.com/adobe/spectrum-css/pull/1430). Use this as your canonical guide for how to get things done, and read on for an explanation.
+First things first, [here's ActionButton implemented with Spectrum Tokens, custom properties API, and WHCM support](https://github.com/adobe/spectrum-css/pull/1430). Use this as your canonical guide for how to get things done, and read on for an explanation.
 
 ### Consult the redlines
 
